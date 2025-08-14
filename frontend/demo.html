@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG System Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-primary-600 p-2 rounded-lg">
+                        <i data-feather="search" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold text-gray-900">RAG System Dashboard</h1>
+                        <p class="text-gray-600">AI-Powered Knowledge Search & Analytics</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-2 text-sm text-gray-500">
+                    <div class="w-2 h-2 bg-green-500 rounded-full" id="status-indicator"></div>
+                    <span id="status-text">API Online</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex space-x-1">
+                <button onclick="showTab('search')" id="search-tab" class="flex items-center space-x-2 px-4 py-3 rounded-t-lg font-medium transition-colors duration-200 bg-primary-600 text-white border-b-2 border-primary-600">
+                    <i data-feather="search" class="w-4 h-4"></i>
+                    <span>Search</span>
+                </button>
+                <button onclick="showTab('stats')" id="stats-tab" class="flex items-center space-x-2 px-4 py-3 rounded-t-lg font-medium transition-colors duration-200 bg-gray-100 text-gray-700 hover:bg-gray-200">
+                    <i data-feather="bar-chart-3" class="w-4 h-4"></i>
+                    <span>Analytics</span>
+                </button>
+                <button onclick="showTab('data')" id="data-tab" class="flex items-center space-x-2 px-4 py-3 rounded-t-lg font-medium transition-colors duration-200 bg-gray-100 text-gray-700 hover:bg-gray-200">
+                    <i data-feather="database" class="w-4 h-4"></i>
+                    <span>Data Sources</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Search Tab -->
+        <div id="search-content" class="space-y-6">
+            <!-- Search Mode Selection -->
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h3 class="text-lg font-semibold mb-4">Search Mode</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <button onclick="setSearchMode('hybrid')" id="hybrid-mode" class="p-4 rounded-lg border-2 border-primary-500 bg-primary-50 text-left transition-all duration-200">
+                        <div class="flex items-center space-x-3">
+                            <div class="p-2 rounded-lg bg-purple-100 text-purple-800">
+                                <i data-feather="zap" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Hybrid Search</h4>
+                                <p class="text-sm text-gray-600 mt-1">Best results using semantic + keyword search</p>
+                            </div>
+                        </div>
+                    </button>
+                    
+                    <button onclick="setSearchMode('semantic')" id="semantic-mode" class="p-4 rounded-lg border-2 border-gray-200 hover:border-gray-300 text-left transition-all duration-200">
+                        <div class="flex items-center space-x-3">
+                            <div class="p-2 rounded-lg bg-blue-100 text-blue-800">
+                                <i data-feather="target" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Semantic Search</h4>
+                                <p class="text-sm text-gray-600 mt-1">Find conceptually similar content</p>
+                            </div>
+                        </div>
+                    </button>
+                    
+                    <button onclick="setSearchMode('fulltext')" id="fulltext-mode" class="p-4 rounded-lg border-2 border-gray-200 hover:border-gray-300 text-left transition-all duration-200">
+                        <div class="flex items-center space-x-3">
+                            <div class="p-2 rounded-lg bg-green-100 text-green-800">
+                                <i data-feather="search" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Keyword Search</h4>
+                                <p class="text-sm text-gray-600 mt-1">Find exact keyword matches</p>
+                            </div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search Form -->
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <form onsubmit="performSearch(event)" class="space-y-4">
+                    <div class="flex space-x-4">
+                        <div class="flex-1">
+                            <input
+                                type="text"
+                                id="search-query"
+                                placeholder="Enter your search query (e.g., 'YouTube AI tutorials')"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none text-lg"
+                            />
+                        </div>
+                        <button
+                            type="button"
+                            onclick="toggleFilters()"
+                            class="px-4 py-3 rounded-lg border bg-white border-gray-300 hover:bg-gray-50 font-medium transition-colors duration-200"
+                        >
+                            <i data-feather="filter" class="w-4 h-4"></i>
+                        </button>
+                        <button
+                            type="submit"
+                            id="search-button"
+                            class="bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200"
+                        >
+                            <i data-feather="search" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Search Results -->
+            <div id="search-results" class="hidden"></div>
+        </div>
+
+        <!-- Stats Tab -->
+        <div id="stats-content" class="hidden space-y-6">
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h3 class="text-lg font-semibold mb-4 flex items-center space-x-2">
+                    <i data-feather="bar-chart-3" class="w-5 h-5 text-primary-600"></i>
+                    <span>System Statistics</span>
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-primary-600">864</div>
+                        <div class="text-sm text-gray-600">Total Embeddings</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-green-600">17</div>
+                        <div class="text-sm text-gray-600">Data Tables</div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-purple-600">245</div>
+                        <div class="text-sm text-gray-600">Scraped Pages</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h4 class="font-medium mb-3">Performance Metrics</h4>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-blue-50 rounded-lg">
+                        <div class="text-2xl font-bold text-blue-600">~50ms</div>
+                        <div class="text-sm text-gray-600">Avg Query Time</div>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-green-50 rounded-lg">
+                        <div class="text-2xl font-bold text-green-600">99.8%</div>
+                        <div class="text-sm text-gray-600">Search Success</div>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-purple-50 rounded-lg">
+                        <div class="text-2xl font-bold text-purple-600">3</div>
+                        <div class="text-sm text-gray-600">Search Modes</div>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-orange-50 rounded-lg">
+                        <div class="text-2xl font-bold text-orange-600">Live</div>
+                        <div class="text-sm text-gray-600">Cache Status</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Data Sources Tab -->
+        <div id="data-content" class="hidden">
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h3 class="text-lg font-semibold mb-4">Data Sources</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">YouTube Videos</h4>
+                        <p class="text-sm text-gray-600 mt-1">AI tutorial videos and transcripts</p>
+                        <div class="mt-2 text-xs text-gray-500">59 videos indexed</div>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">Scraped Content</h4>
+                        <p class="text-sm text-gray-600 mt-1">Web-scraped articles and guides</p>
+                        <div class="mt-2 text-xs text-gray-500">245 embeddings generated</div>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">AI Tools Database</h4>
+                        <p class="text-sm text-gray-600 mt-1">Comprehensive tool listings</p>
+                        <div class="mt-2 text-xs text-gray-500">200+ tools catalogued</div>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">Courses & Training</h4>
+                        <p class="text-sm text-gray-600 mt-1">Educational resources</p>
+                        <div class="mt-2 text-xs text-gray-500">50+ courses listed</div>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">Browser Extensions</h4>
+                        <p class="text-sm text-gray-600 mt-1">AI-powered browser tools</p>
+                        <div class="mt-2 text-xs text-gray-500">30+ extensions</div>
+                    </div>
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-medium text-gray-900">Documentation</h4>
+                        <p class="text-sm text-gray-600 mt-1">API docs and technical guides</p>
+                        <div class="mt-2 text-xs text-gray-500">150+ pages scraped</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let currentSearchMode = 'hybrid';
+        let currentTab = 'search';
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Check API health
+        async function checkHealth() {
+            try {
+                const response = await axios.get('http://localhost:8000/health');
+                document.getElementById('status-indicator').className = 'w-2 h-2 bg-green-500 rounded-full';
+                document.getElementById('status-text').textContent = 'API Online';
+            } catch (error) {
+                document.getElementById('status-indicator').className = 'w-2 h-2 bg-red-500 rounded-full';
+                document.getElementById('status-text').textContent = 'API Offline';
+            }
+        }
+
+        // Tab management
+        function showTab(tabName) {
+            // Hide all content
+            document.getElementById('search-content').classList.add('hidden');
+            document.getElementById('stats-content').classList.add('hidden');
+            document.getElementById('data-content').classList.add('hidden');
+
+            // Reset all tab styles
+            const tabs = ['search-tab', 'stats-tab', 'data-tab'];
+            tabs.forEach(id => {
+                const tab = document.getElementById(id);
+                tab.className = 'flex items-center space-x-2 px-4 py-3 rounded-t-lg font-medium transition-colors duration-200 bg-gray-100 text-gray-700 hover:bg-gray-200';
+            });
+
+            // Show selected content and highlight tab
+            document.getElementById(tabName + '-content').classList.remove('hidden');
+            const activeTab = document.getElementById(tabName + '-tab');
+            activeTab.className = 'flex items-center space-x-2 px-4 py-3 rounded-t-lg font-medium transition-colors duration-200 bg-primary-600 text-white border-b-2 border-primary-600';
+            
+            currentTab = tabName;
+        }
+
+        // Search mode management
+        function setSearchMode(mode) {
+            currentSearchMode = mode;
+            
+            // Reset all mode buttons
+            const modes = ['hybrid-mode', 'semantic-mode', 'fulltext-mode'];
+            modes.forEach(id => {
+                document.getElementById(id).className = 'p-4 rounded-lg border-2 border-gray-200 hover:border-gray-300 text-left transition-all duration-200';
+            });
+
+            // Highlight selected mode
+            document.getElementById(mode + '-mode').className = 'p-4 rounded-lg border-2 border-primary-500 bg-primary-50 text-left transition-all duration-200';
+            
+            // Update placeholder text
+            const placeholders = {
+                'hybrid': 'YouTube AI tutorials',
+                'semantic': 'latest AI models',
+                'fulltext': 'GPT-4 features'
+            };
+            document.getElementById('search-query').placeholder = `Enter your search query (e.g., '${placeholders[mode]}')`;
+        }
+
+        // Perform search
+        async function performSearch(event) {
+            event.preventDefault();
+            
+            const query = document.getElementById('search-query').value.trim();
+            if (!query) return;
+
+            const searchButton = document.getElementById('search-button');
+            const resultsContainer = document.getElementById('search-results');
+            
+            // Show loading state
+            searchButton.innerHTML = '<div class="animate-spin rounded-full h-4 w-4 border-b-2 border-white"></div>';
+            resultsContainer.classList.remove('hidden');
+            resultsContainer.innerHTML = '<div class="bg-white rounded-lg shadow-sm p-6 text-center"><div class="animate-spin rounded-full h-8 w-8 border-b-2 border-primary-600 mx-auto"></div><p class="mt-2 text-gray-600">Searching...</p></div>';
+
+            try {
+                const searchData = {
+                    query: query,
+                    top_k: 5,
+                    search_type: currentSearchMode
+                };
+
+                const endpoint = currentSearchMode === 'hybrid' ? '/hybrid-search' : '/search';
+                const response = await axios.post(`http://localhost:8000${endpoint}`, searchData);
+                
+                displayResults(response.data);
+            } catch (error) {
+                resultsContainer.innerHTML = `
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-6">
+                        <div class="flex items-center space-x-2 text-red-800">
+                            <i data-feather="alert-circle" class="w-5 h-5"></i>
+                            <h3 class="text-lg font-medium">Search Failed</h3>
+                        </div>
+                        <p class="text-red-700 mt-2">${error.response?.data?.detail || 'Search failed. Please try again.'}</p>
+                    </div>
+                `;
+                feather.replace();
+            } finally {
+                searchButton.innerHTML = '<i data-feather="search" class="w-4 h-4"></i>';
+                feather.replace();
+            }
+        }
+
+        // Display search results
+        function displayResults(results) {
+            const container = document.getElementById('search-results');
+            
+            if (results.results && results.results.length > 0) {
+                let html = `
+                    <div class="bg-white rounded-lg shadow-sm">
+                        <div class="px-6 py-4 border-b">
+                            <div class="flex items-center space-x-3">
+                                <i data-feather="${getSearchIcon(currentSearchMode)}" class="w-5 h-5 text-primary-600"></i>
+                                <div>
+                                    <h3 class="text-lg font-semibold">Search Results</h3>
+                                    <div class="flex items-center space-x-4 text-sm text-gray-600">
+                                        <span>"${results.query}"</span>
+                                        <span>⚡ ${results.processing_time_ms}ms</span>
+                                        <span>✓ ${results.total_results} results</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="divide-y divide-gray-100">
+                `;
+
+                results.results.forEach((result, index) => {
+                    const sourceColor = getSourceColor(result.table_name);
+                    const sourceName = formatTableName(result.table_name);
+                    
+                    html += `
+                        <div class="p-6 hover:bg-gray-50 transition-colors duration-150">
+                            <div class="flex items-start justify-between mb-3">
+                                <div class="flex items-center space-x-3 min-w-0 flex-1">
+                                    <span class="inline-flex items-center justify-center w-6 h-6 bg-primary-100 text-primary-800 text-sm font-medium rounded-full">
+                                        ${index + 1}
+                                    </span>
+                                    <div class="min-w-0 flex-1">
+                                        ${result.source_title ? `<h4 class="text-lg font-medium text-gray-900 mb-1">${result.source_title}</h4>` : ''}
+                                        <div class="flex items-center space-x-2 text-sm">
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${sourceColor}">
+                                                ${sourceName}
+                                            </span>
+                                            <span class="text-gray-500">•</span>
+                                            <span class="text-gray-600">Score: ${result.score.toFixed(4)}</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                ${result.source_url ? `
+                                <a href="${result.source_url}" target="_blank" class="flex-shrink-0 text-primary-600 hover:text-primary-800 ml-4" 
+                                   onclick="trackClick(${JSON.stringify(results.query)}, ${result.row_id}, ${JSON.stringify(result.table_name)}, ${JSON.stringify(result.source_url)}, ${JSON.stringify(result.source_title || '')}, ${index + 1}); return true;">
+                                    <i data-feather="external-link" class="w-4 h-4"></i>
+                                </a>
+                                ` : ''}
+                            </div>
+                            <div class="prose prose-sm max-w-none">
+                                <p class="text-gray-700 leading-relaxed">${highlightText(result.content, results.query)}</p>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                html += '</div></div>';
+                container.innerHTML = html;
+            } else {
+                container.innerHTML = `
+                    <div class="bg-white rounded-lg shadow-sm p-12 text-center">
+                        <i data-feather="search" class="w-12 h-12 text-gray-400 mx-auto mb-4"></i>
+                        <h3 class="text-lg font-medium text-gray-900 mb-2">No results found</h3>
+                        <p class="text-gray-600">Try adjusting your search query or changing the search mode.</p>
+                    </div>
+                `;
+            }
+            
+            feather.replace();
+        }
+
+        // Helper functions
+        function getSearchIcon(mode) {
+            const icons = { hybrid: 'zap', semantic: 'target', fulltext: 'search' };
+            return icons[mode] || 'search';
+        }
+
+        function getSourceColor(tableName) {
+            const colors = {
+                'youtube_videos': 'bg-red-100 text-red-800',
+                'scraped_content': 'bg-blue-100 text-blue-800',
+                'top_ai_tools': 'bg-green-100 text-green-800',
+                'learning_websites': 'bg-purple-100 text-purple-800',
+                'cert_courses_clean': 'bg-orange-100 text-orange-800',
+            };
+            return colors[tableName] || 'bg-gray-100 text-gray-800';
+        }
+
+        function formatTableName(tableName) {
+            const names = {
+                'youtube_videos': 'YouTube',
+                'scraped_content': 'Web Content',
+                'top_ai_tools': 'AI Tools',
+                'learning_websites': 'Learning',
+                'cert_courses_clean': 'Courses',
+            };
+            return names[tableName] || tableName.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        function highlightText(text, query) {
+            if (currentSearchMode === 'semantic') return text;
+            
+            const terms = query.split(' ').filter(term => term.length > 2);
+            let highlighted = text;
+            
+            terms.forEach(term => {
+                const regex = new RegExp(`(${term})`, 'gi');
+                highlighted = highlighted.replace(regex, '<mark class="bg-yellow-200 px-1 rounded font-medium">$1</mark>');
+            });
+            
+            return highlighted;
+        }
+
+        function toggleFilters() {
+            // Placeholder for filters functionality
+            alert('Advanced filters coming soon!');
+        }
+
+        // Track click on search result
+        async function trackClick(query, documentId, tableName, sourceUrl, sourceTitle, rank) {
+            try {
+                // Generate session ID if not exists
+                if (!sessionStorage.getItem('sessionId')) {
+                    sessionStorage.setItem('sessionId', 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9));
+                }
+                
+                const clickData = {
+                    query_text: query,
+                    clicked_document_id: documentId,
+                    table_name: tableName,
+                    source_url: sourceUrl,
+                    source_title: sourceTitle,
+                    search_type: currentSearchMode,
+                    search_rank: rank,
+                    session_id: sessionStorage.getItem('sessionId')
+                };
+                
+                // Send click tracking in background (don't block user)
+                fetch('http://localhost:8000/track-click', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(clickData)
+                }).then(response => {
+                    if (response.ok) {
+                        console.log('Click tracked successfully');
+                    }
+                }).catch(error => {
+                    console.log('Click tracking failed:', error);
+                });
+                
+            } catch (error) {
+                console.log('Click tracking error:', error);
+            }
+            
+            return true; // Allow default link behavior
+        }
+
+        // Initialize
+        checkHealth();
+        setInterval(checkHealth, 30000); // Check health every 30 seconds
+    </script>
+</body>
+</html>

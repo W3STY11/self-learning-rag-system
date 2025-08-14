@@ -1,0 +1,26 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.1.1
+
+# Database
+psycopg2-binary==2.9.10
+pgvector==0.4.1
+sqlalchemy==1.4.46
+
+# Caching
+redis==5.0.1
+
+# Rate limiting
+slowapi==0.1.9
+
+# ML/Embeddings
+sentence-transformers==5.1.0
+numpy==2.3.2
+pandas==2.2.3
+
+# Utilities
+python-multipart==0.0.6
+httpx==0.26.0
+rich==13.9.4

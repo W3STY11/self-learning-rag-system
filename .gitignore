@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Data (sensitive - keep local only)
+data/*.xlsx
+data/*.csv
+data/sheets_json/
+*.xlsx
+*.pdf
+
+# Logs
+logs/
+*.log
+scraping_log.txt
+
+# Cache
+.cache/
+*.cache
+
+# Secrets
+secrets.yaml
+config.yaml
+credentials.json
+
+# Local testing
+frontend/node_modules/
+frontend/dist/

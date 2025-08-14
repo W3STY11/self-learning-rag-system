@@ -1,0 +1,1851 @@
+{
+  "metadata": {
+    "total_urls": 293,
+    "unique_urls": 263,
+    "extracted_at": "2025-08-13T17:55:16.881832",
+    "source_file": "data/SAKES AI Database v2.xlsx"
+  },
+  "urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=nuEhBT31KQw",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:15.978758"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0Kr1eh1wwb8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:15.978767"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qU3fmidNbJE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:15.978770"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:15.978771"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V4x3L6Va7vs",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:15.978772"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bIxbpIwYTXI",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:15.978774"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5i2Hn8OG94o",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:15.978775"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=riO3e-FBieA",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:15.978776"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QnZYrD5ia7c",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:15.978777"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=p09yRj47kNM",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:15.978778"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nVyD6THcvDQ",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:15.978779"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=v7i4mTHSym8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:15.978781"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZS0j-BtNoms",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:15.978782"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=upDOltxNRqQ",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:15.978783"
+    },
+    {
+      "url": "https://youtu.be/3cvczHJSRNs",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:15.978784"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lLprprtHfts",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:15.978785"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fSRd7CbMls0",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:15.978786"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eW53T_6WQis",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:15.978787"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JYtZ2zsdE_s",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:15.978789"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 19,
+      "extracted_at": "2025-08-13T17:55:15.978790"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wjZofJX0v4M&t=77s",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 20,
+      "extracted_at": "2025-08-13T17:55:15.978791"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 21,
+      "extracted_at": "2025-08-13T17:55:15.978792"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 22,
+      "extracted_at": "2025-08-13T17:55:15.978793"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ixc_51A6dOw",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 23,
+      "extracted_at": "2025-08-13T17:55:15.978794"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zWEV2aE4RMg",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 24,
+      "extracted_at": "2025-08-13T17:55:15.978795"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pBdjGd-inmE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 25,
+      "extracted_at": "2025-08-13T17:55:15.978797"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=duGOA6ZiGtE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 26,
+      "extracted_at": "2025-08-13T17:55:15.978798"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=RNODXga669Q",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 27,
+      "extracted_at": "2025-08-13T17:55:15.978799"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zsg50mC7opk",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 28,
+      "extracted_at": "2025-08-13T17:55:15.978800"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pgEdPvOsWsY",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 29,
+      "extracted_at": "2025-08-13T17:55:15.978801"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IjRt9klqY4Y",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 30,
+      "extracted_at": "2025-08-13T17:55:15.978803"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cMuif_hJGPI",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 31,
+      "extracted_at": "2025-08-13T17:55:15.978804"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KrV6ldHymwQ",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 32,
+      "extracted_at": "2025-08-13T17:55:15.978805"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CxbHw93oWP0",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 33,
+      "extracted_at": "2025-08-13T17:55:15.978806"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aO-HoPDUges",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 34,
+      "extracted_at": "2025-08-13T17:55:15.978807"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=p8eYHO07o6E",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 35,
+      "extracted_at": "2025-08-13T17:55:15.978808"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BCW-wrDzWCs",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 36,
+      "extracted_at": "2025-08-13T17:55:15.978809"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=W0v1GI-aPhM",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 37,
+      "extracted_at": "2025-08-13T17:55:15.978811"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=R8zCOp5WyLk",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 38,
+      "extracted_at": "2025-08-13T17:55:15.978812"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2D72MYTqUbE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 39,
+      "extracted_at": "2025-08-13T17:55:15.978813"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SGRX7crXpV8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 40,
+      "extracted_at": "2025-08-13T17:55:15.978814"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OchvMzwmAdg",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 41,
+      "extracted_at": "2025-08-13T17:55:15.978815"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Tp_TX4UWZf4",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 43,
+      "extracted_at": "2025-08-13T17:55:15.978817"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eUe9sh4aDBw",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 44,
+      "extracted_at": "2025-08-13T17:55:15.978818"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gl0jwZfd5MY",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 45,
+      "extracted_at": "2025-08-13T17:55:15.978819"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LbRLCjTjmhg",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 46,
+      "extracted_at": "2025-08-13T17:55:15.978821"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Fv6L_dJgtg8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 47,
+      "extracted_at": "2025-08-13T17:55:15.978822"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iadTw0HwfNA",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 48,
+      "extracted_at": "2025-08-13T17:55:15.978823"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1wTul0NjBpc",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 49,
+      "extracted_at": "2025-08-13T17:55:15.978824"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YgvL0dA_2Pg",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 50,
+      "extracted_at": "2025-08-13T17:55:15.978825"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vzaTs6_vkh8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 51,
+      "extracted_at": "2025-08-13T17:55:15.978826"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HlolIHMBg7w",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 52,
+      "extracted_at": "2025-08-13T17:55:15.978827"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IyjCvUlxbs8",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 53,
+      "extracted_at": "2025-08-13T17:55:15.978829"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Yh2wG8sVv7I",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 54,
+      "extracted_at": "2025-08-13T17:55:15.978830"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=I4uHE_DhaWE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 55,
+      "extracted_at": "2025-08-13T17:55:15.978831"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9GZ1MugrDAc",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 56,
+      "extracted_at": "2025-08-13T17:55:15.978832"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GFfLbOs66Ck",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 57,
+      "extracted_at": "2025-08-13T17:55:15.978833"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dX9MJM5EokE",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 58,
+      "extracted_at": "2025-08-13T17:55:15.978834"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=r5KLE6rUYCs&t=768s",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 59,
+      "extracted_at": "2025-08-13T17:55:15.978835"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=I4fQqGeU9HQ",
+      "source_sheet": "YouTube Videos",
+      "source_column": "Video URL",
+      "row_index": 60,
+      "extracted_at": "2025-08-13T17:55:15.978837"
+    },
+    {
+      "url": "https://www.youtube.com/@mitocw",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:15.993414"
+    },
+    {
+      "url": "https://www.youtube.com/@stanfordonline",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:15.993421"
+    },
+    {
+      "url": "https://www.youtube.com/@WhatsAI",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:15.993423"
+    },
+    {
+      "url": "https://www.youtube.com/@SirajRaval",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:15.993424"
+    },
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:15.993425"
+    },
+    {
+      "url": "https://www.youtube.com/@aiexplained-official",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:15.993427"
+    },
+    {
+      "url": "https://www.youtube.com/@MattVidPro",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:15.993428"
+    },
+    {
+      "url": "https://www.youtube.com/@matthew_berman",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:15.993429"
+    },
+    {
+      "url": "https://www.youtube.com/@OpenAI",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:15.993430"
+    },
+    {
+      "url": "https://www.youtube.com/@AICoffeeBreak",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:15.993431"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:15.993432"
+    },
+    {
+      "url": "https://www.youtube.com/@anthropic-ai",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:15.993433"
+    },
+    {
+      "url": "https://www.youtube.com/@sunnysavita10",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:15.993434"
+    },
+    {
+      "url": "https://www.youtube.com/@aiadvantage",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:15.993436"
+    },
+    {
+      "url": "https://www.youtube.com/@TinaHuang1",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:15.993437"
+    },
+    {
+      "url": "https://www.youtube.com/@googlecloudtech",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:15.993438"
+    },
+    {
+      "url": "https://www.youtube.com/@cs50",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:15.993439"
+    },
+    {
+      "url": "https://www.youtube.com/@iNeuronai",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:15.993440"
+    },
+    {
+      "url": "https://www.youtube.com/@datasciencedojo",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:15.993441"
+    },
+    {
+      "url": "https://www.youtube.com/@dataschool",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 19,
+      "extracted_at": "2025-08-13T17:55:15.993442"
+    },
+    {
+      "url": "https://www.youtube.com/@krishnaik06",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 20,
+      "extracted_at": "2025-08-13T17:55:15.993443"
+    },
+    {
+      "url": "https://www.youtube.com/@TechWorldwithNana",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 21,
+      "extracted_at": "2025-08-13T17:55:15.993444"
+    },
+    {
+      "url": "https://www.youtube.com/@deeplearningai",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 22,
+      "extracted_at": "2025-08-13T17:55:15.993446"
+    },
+    {
+      "url": "https://www.youtube.com/@IBMTechnology",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 23,
+      "extracted_at": "2025-08-13T17:55:15.993447"
+    },
+    {
+      "url": "https://www.youtube.com/@MachineLearningExplained",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 24,
+      "extracted_at": "2025-08-13T17:55:15.993448"
+    },
+    {
+      "url": "https://www.youtube.com/@machinelearningtv",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 25,
+      "extracted_at": "2025-08-13T17:55:15.993449"
+    },
+    {
+      "url": "https://www.youtube.com/@coursera",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 26,
+      "extracted_at": "2025-08-13T17:55:15.993450"
+    },
+    {
+      "url": "https://www.youtube.com/@edxonline",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 27,
+      "extracted_at": "2025-08-13T17:55:15.993451"
+    },
+    {
+      "url": "https://www.youtube.com/@CodeWithHarry",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 28,
+      "extracted_at": "2025-08-13T17:55:15.993452"
+    },
+    {
+      "url": "https://www.youtube.com/@programmingwithmosh",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 29,
+      "extracted_at": "2025-08-13T17:55:15.993453"
+    },
+    {
+      "url": "https://www.youtube.com/@TechWithTim",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 30,
+      "extracted_at": "2025-08-13T17:55:15.993454"
+    },
+    {
+      "url": "https://www.youtube.com/@freecodecamp",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 31,
+      "extracted_at": "2025-08-13T17:55:15.993455"
+    },
+    {
+      "url": "https://www.youtube.com/@GUVI",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 32,
+      "extracted_at": "2025-08-13T17:55:15.993456"
+    },
+    {
+      "url": "https://www.youtube.com/@sentdex",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 33,
+      "extracted_at": "2025-08-13T17:55:15.993457"
+    },
+    {
+      "url": "https://www.youtube.com/@PythonEngineer",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 34,
+      "extracted_at": "2025-08-13T17:55:15.993459"
+    },
+    {
+      "url": "https://www.youtube.com/@coreyms",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 35,
+      "extracted_at": "2025-08-13T17:55:15.993460"
+    },
+    {
+      "url": "https://www.youtube.com/@YannicKilcher",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 36,
+      "extracted_at": "2025-08-13T17:55:15.993461"
+    },
+    {
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 37,
+      "extracted_at": "2025-08-13T17:55:15.993462"
+    },
+    {
+      "url": "https://www.youtube.com/@TheRoyalInstitution",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 38,
+      "extracted_at": "2025-08-13T17:55:15.993463"
+    },
+    {
+      "url": "https://www.youtube.com/@statquest",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 39,
+      "extracted_at": "2025-08-13T17:55:15.993464"
+    },
+    {
+      "url": "https://www.youtube.com/@iamAImaster",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 40,
+      "extracted_at": "2025-08-13T17:55:15.993465"
+    },
+    {
+      "url": "https://www.youtube.com/@SkillLeapAI",
+      "source_sheet": "YouTube Channels",
+      "source_column": "Channel URL",
+      "row_index": 42,
+      "extracted_at": "2025-08-13T17:55:15.993467"
+    },
+    {
+      "url": "https://www.elementsofai.com",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.071660"
+    },
+    {
+      "url": "https://www.coursera.org/learn/ai-for-everyone",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.071668"
+    },
+    {
+      "url": "https://www.coursera.org/learn/introduction-to-ai",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.071670"
+    },
+    {
+      "url": "https://www.coursera.org/learn/prompt-engineering",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:16.071671"
+    },
+    {
+      "url": "https://www.coursera.org/learn/essentials-of-prompt-engineering",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:16.071672"
+    },
+    {
+      "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:16.071673"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/paths/118",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:16.071675"
+    },
+    {
+      "url": "https://alison.com/course/artificial-intelligence-in-operations",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:16.071676"
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 19,
+      "extracted_at": "2025-08-13T17:55:16.071677"
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 20,
+      "extracted_at": "2025-08-13T17:55:16.071678"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-chat-and-channels-cccccca2-9dc8-49a9-ab76-b1a8ee21486c",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 21,
+      "extracted_at": "2025-08-13T17:55:16.071680"
+    },
+    {
+      "url": "https://www.coursera.org/specializations/ai-for-business-wharton",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 22,
+      "extracted_at": "2025-08-13T17:55:16.071681"
+    },
+    {
+      "url": "https://www.elementsofai.com/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 23,
+      "extracted_at": "2025-08-13T17:55:16.071682"
+    },
+    {
+      "url": "https://www.promptingguide.ai/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 24,
+      "extracted_at": "2025-08-13T17:55:16.071683"
+    },
+    {
+      "url": "https://www.linkedin.com/learning/paths/applying-generative-ai-as-a-business-professional",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 25,
+      "extracted_at": "2025-08-13T17:55:16.071684"
+    },
+    {
+      "url": "https://www.boisestate.edu/news/2025/02/28/sass-launches-free-artificial-intelligence-course-for-seniors/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 26,
+      "extracted_at": "2025-08-13T17:55:16.071686"
+    },
+    {
+      "url": "https://abilitynet.org.uk/webinars/introduction-ai-older-people",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 27,
+      "extracted_at": "2025-08-13T17:55:16.071687"
+    },
+    {
+      "url": "https://academy.hubspot.com/courses/ai-for-marketers",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 28,
+      "extracted_at": "2025-08-13T17:55:16.071688"
+    },
+    {
+      "url": "https://professionalonline2.mit.edu/no-code-artificial-intelligence-machine-learning-program",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 29,
+      "extracted_at": "2025-08-13T17:55:16.071690"
+    },
+    {
+      "url": "https://cloud.google.com/training/machinelearning-ai",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 30,
+      "extracted_at": "2025-08-13T17:55:16.071691"
+    },
+    {
+      "url": "https://www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 31,
+      "extracted_at": "2025-08-13T17:55:16.071692"
+    },
+    {
+      "url": "https://zapier.com/blog/best-ai-courses/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 32,
+      "extracted_at": "2025-08-13T17:55:16.071693"
+    },
+    {
+      "url": "https://community.deeplearning.ai/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 33,
+      "extracted_at": "2025-08-13T17:55:16.071694"
+    },
+    {
+      "url": "https://www.coursera.org/articles/how-to-learn-artificial-intelligence",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 34,
+      "extracted_at": "2025-08-13T17:55:16.071695"
+    },
+    {
+      "url": "https://www.vktr.com/ai-upskilling/10-top-ai-certifications-for-pros-without-technical-backgrounds",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 35,
+      "extracted_at": "2025-08-13T17:55:16.071697"
+    },
+    {
+      "url": "https://rycolab.io/classes/llm-s23/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 36,
+      "extracted_at": "2025-08-13T17:55:16.071698"
+    },
+    {
+      "url": "https://www.cs.princeton.edu/courses/archive/fall22/cos597G/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 37,
+      "extracted_at": "2025-08-13T17:55:16.071699"
+    },
+    {
+      "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 38,
+      "extracted_at": "2025-08-13T17:55:16.071700"
+    },
+    {
+      "url": "https://stanford-cs324.github.io/winter2022/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 39,
+      "extracted_at": "2025-08-13T17:55:16.071701"
+    },
+    {
+      "url": "https://www.coursera.org/learn/introduction-to-generative-ai",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 40,
+      "extracted_at": "2025-08-13T17:55:16.071703"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/paths/118/course_templates/539",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 41,
+      "extracted_at": "2025-08-13T17:55:16.071704"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/paths/118/course_templates/536",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 42,
+      "extracted_at": "2025-08-13T17:55:16.071705"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/course_templates/538",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 43,
+      "extracted_at": "2025-08-13T17:55:16.071707"
+    },
+    {
+      "url": "https://www.cloudskillsboost.google/course_templates/554",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 44,
+      "extracted_at": "2025-08-13T17:55:16.071708"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 45,
+      "extracted_at": "2025-08-13T17:55:16.071709"
+    },
+    {
+      "url": "https://learnprompting.org/courses/chatgpt-for-everyone",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 46,
+      "extracted_at": "2025-08-13T17:55:16.071710"
+    },
+    {
+      "url": "https://codekidz.ai/lesson-intro/generative-a-362093",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 47,
+      "extracted_at": "2025-08-13T17:55:16.071711"
+    },
+    {
+      "url": "https://learn.deeplearning.ai/reinforcement-learning-from-human-feedback",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 48,
+      "extracted_at": "2025-08-13T17:55:16.071713"
+    },
+    {
+      "url": "https://learn.deeplearning.ai/building-applications-vector-databases",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 49,
+      "extracted_at": "2025-08-13T17:55:16.071714"
+    },
+    {
+      "url": "https://learn.deeplearning.ai/finetuning-large-language-models",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 50,
+      "extracted_at": "2025-08-13T17:55:16.071715"
+    },
+    {
+      "url": "http://learn.deeplearning.ai/langchain-chat-with-your-data/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 51,
+      "extracted_at": "2025-08-13T17:55:16.071716"
+    },
+    {
+      "url": "https://learn.deeplearning.ai/chatgpt-building-system",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 52,
+      "extracted_at": "2025-08-13T17:55:16.071717"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/prompt-engineering-with-llama-2/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 53,
+      "extracted_at": "2025-08-13T17:55:16.071719"
+    },
+    {
+      "url": "https://learn.deeplearning.ai/chatgpt-prompt-eng/lesson/1/introduction",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 54,
+      "extracted_at": "2025-08-13T17:55:16.071720"
+    },
+    {
+      "url": "https://www.coursera.org/specializations/prompt-engineering",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 55,
+      "extracted_at": "2025-08-13T17:55:16.071721"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/open-source-models-hugging-face/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 56,
+      "extracted_at": "2025-08-13T17:55:16.071722"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/knowledge-graphs-rag/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 57,
+      "extracted_at": "2025-08-13T17:55:16.071723"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 58,
+      "extracted_at": "2025-08-13T17:55:16.071724"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/google-cloud-vertex-ai/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 59,
+      "extracted_at": "2025-08-13T17:55:16.071726"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/javascript-rag-web-apps-with-llamaindex/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 60,
+      "extracted_at": "2025-08-13T17:55:16.071727"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/quantization-fundamentals-with-hugging-face/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 61,
+      "extracted_at": "2025-08-13T17:55:16.071728"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/preprocessing-unstructured-data-for-llm-applications/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 62,
+      "extracted_at": "2025-08-13T17:55:16.071729"
+    },
+    {
+      "url": "https://learn.activeloop.ai/courses/rag",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 63,
+      "extracted_at": "2025-08-13T17:55:16.071731"
+    },
+    {
+      "url": "https://www.deeplearning.ai/short-courses/quantization-in-depth/",
+      "source_sheet": "Cert Courses Clean",
+      "source_column": "Course Name",
+      "row_index": 64,
+      "extracted_at": "2025-08-13T17:55:16.071732"
+    },
+    {
+      "url": "https://www.coursera.org/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.291111"
+    },
+    {
+      "url": "https://www.edx.org/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:16.291121"
+    },
+    {
+      "url": "https://www.udacity.com/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:16.291123"
+    },
+    {
+      "url": "https://www.linkedin.com/learning/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.291124"
+    },
+    {
+      "url": "https://www.datacamp.com/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:16.291125"
+    },
+    {
+      "url": "https://www.pluralsight.com/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.291127"
+    },
+    {
+      "url": "https://www.khanacademy.org/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:16.291128"
+    },
+    {
+      "url": "https://ocw.mit.edu/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.291129"
+    },
+    {
+      "url": "https://www.futurelearn.com/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:16.291130"
+    },
+    {
+      "url": "https://www.deeplearning.ai/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:16.291131"
+    },
+    {
+      "url": "https://www.fast.ai/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.291132"
+    },
+    {
+      "url": "https://www.aws.training/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.291133"
+    },
+    {
+      "url": "https://docs.microsoft.com/en-us/learn/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.291135"
+    },
+    {
+      "url": "https://brilliant.org/",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Website",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.291136"
+    },
+    {
+      "url": "https://logo.clearbit.com/coursera.org",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.291150"
+    },
+    {
+      "url": "https://logo.clearbit.com/edx.org",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:16.291152"
+    },
+    {
+      "url": "https://logo.clearbit.com/udacity.com",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:16.291153"
+    },
+    {
+      "url": "https://logo.clearbit.com/linkedin.com/learning",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.291154"
+    },
+    {
+      "url": "https://logo.clearbit.com/datacamp.com",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:16.291156"
+    },
+    {
+      "url": "https://logo.clearbit.com/pluralsight.com",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.291157"
+    },
+    {
+      "url": "https://logo.clearbit.com/khanacademy.org",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:16.291158"
+    },
+    {
+      "url": "https://logo.clearbit.com/ocw.mit.edu",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.291159"
+    },
+    {
+      "url": "https://logo.clearbit.com/futurelearn.com",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:16.291160"
+    },
+    {
+      "url": "https://logo.clearbit.com/deeplearning.ai",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:16.291162"
+    },
+    {
+      "url": "https://logo.clearbit.com/fast.ai",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.291163"
+    },
+    {
+      "url": "https://logo.clearbit.com/aws.amazon.com/training",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.291164"
+    },
+    {
+      "url": "https://logo.clearbit.com/learn.microsoft.com",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.291165"
+    },
+    {
+      "url": "https://logo.clearbit.com/brilliant.org",
+      "source_sheet": "Learning Platforms",
+      "source_column": "Thumbnail URL",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.291167"
+    },
+    {
+      "url": "https://claude.ai",
+      "source_sheet": "GPT_Tool_Comparison_Matrix",
+      "source_column": "Direct Link or Access URL",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.382659"
+    },
+    {
+      "url": "https://chat.openai.com",
+      "source_sheet": "GPT_Tool_Comparison_Matrix",
+      "source_column": "Direct Link or Access URL",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:16.382669"
+    },
+    {
+      "url": "https://x.ai",
+      "source_sheet": "GPT_Tool_Comparison_Matrix",
+      "source_column": "Direct Link or Access URL",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.382671"
+    },
+    {
+      "url": "https://gemini.google.com",
+      "source_sheet": "GPT_Tool_Comparison_Matrix",
+      "source_column": "Direct Link or Access URL",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:16.382672"
+    },
+    {
+      "url": "https://www.perplexity.ai",
+      "source_sheet": "GPT_Tool_Comparison_Matrix",
+      "source_column": "Direct Link or Access URL",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.382673"
+    },
+    {
+      "url": "https://www.anthropic.com/pricing",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.487835"
+    },
+    {
+      "url": "https://openai.com/chatgpt/pricing",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.487847"
+    },
+    {
+      "url": "https://gemini.google/subscriptions",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.487852"
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.487855"
+    },
+    {
+      "url": "https://docs.x.ai/docs/models?cluster=us-east-1#detailed-pricing-for-all-grok-models",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.487857"
+    },
+    {
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:16.487864"
+    },
+    {
+      "url": "https://www.perplexity.ai/enterprise/pricing",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:16.487866"
+    },
+    {
+      "url": "https://docs.perplexity.ai/getting-started/pricing",
+      "source_sheet": "GPT Plans and Pricing",
+      "source_column": "Documentation Link",
+      "row_index": 19,
+      "extracted_at": "2025-08-13T17:55:16.487868"
+    },
+    {
+      "url": "https://zapier.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.669868"
+    },
+    {
+      "url": "https://www.make.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:16.669869"
+    },
+    {
+      "url": "https://powerautomate.microsoft.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.669870"
+    },
+    {
+      "url": "https://www.uipath.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:16.669871"
+    },
+    {
+      "url": "https://www.automationanywhere.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:16.669872"
+    },
+    {
+      "url": "https://www.bardeen.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.669873"
+    },
+    {
+      "url": "https://www.descript.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.669874"
+    },
+    {
+      "url": "https://runwayml.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.669876"
+    },
+    {
+      "url": "https://pictory.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.669877"
+    },
+    {
+      "url": "https://www.canva.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:16.669878"
+    },
+    {
+      "url": "https://www.lumen5.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:16.669879"
+    },
+    {
+      "url": "https://www.copy.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:16.669880"
+    },
+    {
+      "url": "https://tome.app",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:16.669881"
+    },
+    {
+      "url": "https://scribehow.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:16.669882"
+    },
+    {
+      "url": "https://www.guidde.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 19,
+      "extracted_at": "2025-08-13T17:55:16.669883"
+    },
+    {
+      "url": "https://www.jasper.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 20,
+      "extracted_at": "2025-08-13T17:55:16.669885"
+    },
+    {
+      "url": "https://www.ocoya.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 21,
+      "extracted_at": "2025-08-13T17:55:16.669886"
+    },
+    {
+      "url": "https://www.lavender.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 22,
+      "extracted_at": "2025-08-13T17:55:16.669887"
+    },
+    {
+      "url": "https://www.polymersearch.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 23,
+      "extracted_at": "2025-08-13T17:55:16.669888"
+    },
+    {
+      "url": "https://www.thoughtspot.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 24,
+      "extracted_at": "2025-08-13T17:55:16.669889"
+    },
+    {
+      "url": "https://www.monkeylearn.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 25,
+      "extracted_at": "2025-08-13T17:55:16.669890"
+    },
+    {
+      "url": "https://www.notion.so/product/ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 26,
+      "extracted_at": "2025-08-13T17:55:16.669892"
+    },
+    {
+      "url": "https://www.usemotion.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 27,
+      "extracted_at": "2025-08-13T17:55:16.669893"
+    },
+    {
+      "url": "https://www.fireflies.ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 28,
+      "extracted_at": "2025-08-13T17:55:16.669894"
+    },
+    {
+      "url": "https://clickup.com/ai",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 29,
+      "extracted_at": "2025-08-13T17:55:16.669895"
+    },
+    {
+      "url": "https://www.usemotion.com/projects",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 30,
+      "extracted_at": "2025-08-13T17:55:16.669896"
+    },
+    {
+      "url": "https://trello.com",
+      "source_sheet": "Top AI Tools",
+      "source_column": "Website URL",
+      "row_index": 31,
+      "extracted_at": "2025-08-13T17:55:16.669897"
+    },
+    {
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.693877"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/ai-summary/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:16.693884"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/bardeen-ai/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:16.693886"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/chatgpt-writer/gfdkimpbcpahaombhbimeihdjnejgicl",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.693888"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/compose-ai/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:16.693889"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.693890"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/grammarly-for-chrome/kbfnbcaeplbcioakkpcpgfkobkghlhen",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:16.693891"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/immersive-translate/xyz123abc456",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.693893"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/maxai/mefplhcckpkhpldnjjfljljjljjljjlj",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:16.693894"
+    },
+    {
+      "url": "https://microsoftedge.microsoft.com/addons/detail/microsoft-edge-copilot/xyz123456789",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:16.693895"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/momentum/laookkfknpbbblfpciffpaejjkokdgca",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.693896"
+    },
+    {
+      "url": "https://microsoftedge.microsoft.com/addons/detail/monica-ai-assistant/ghijkl789012",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.693898"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.693899"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/otterai/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.693900"
+    },
+    {
+      "url": "https://microsoftedge.microsoft.com/addons/detail/perplexity-ask-anything/abcdef123456",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:16.693901"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/scribe-ai/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:16.693902"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/text-blaze-ai/gkcfhbncddjplkbbkplkplkplkplkplk",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:16.693904"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/tldr-this/abcdefghijklmno",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:16.693905"
+    },
+    {
+      "url": "https://chrome.google.com/webstore/detail/todoist-for-chrome/jldhpllghnbhlbpcmnajkpdmadaolakh",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "url",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:16.693921"
+    },
+    {
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/privacy/",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 0,
+      "extracted_at": "2025-08-13T17:55:16.693940"
+    },
+    {
+      "url": "https://aitoolsinc.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 1,
+      "extracted_at": "2025-08-13T17:55:16.693942"
+    },
+    {
+      "url": "https://bardeen.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 2,
+      "extracted_at": "2025-08-13T17:55:16.693943"
+    },
+    {
+      "url": "https://chatgptwriter.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 3,
+      "extracted_at": "2025-08-13T17:55:16.693944"
+    },
+    {
+      "url": "https://compose.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 4,
+      "extracted_at": "2025-08-13T17:55:16.693945"
+    },
+    {
+      "url": "https://evernote.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 5,
+      "extracted_at": "2025-08-13T17:55:16.693946"
+    },
+    {
+      "url": "https://www.grammarly.com/privacy-policy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 6,
+      "extracted_at": "2025-08-13T17:55:16.693947"
+    },
+    {
+      "url": "https://immersivelabs.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 7,
+      "extracted_at": "2025-08-13T17:55:16.693949"
+    },
+    {
+      "url": "https://maxai.me/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 8,
+      "extracted_at": "2025-08-13T17:55:16.693950"
+    },
+    {
+      "url": "https://privacy.microsoft.com/en-us/privacystatement",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 9,
+      "extracted_at": "2025-08-13T17:55:16.693951"
+    },
+    {
+      "url": "https://momentumdash.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 10,
+      "extracted_at": "2025-08-13T17:55:16.693952"
+    },
+    {
+      "url": "https://monica.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 11,
+      "extracted_at": "2025-08-13T17:55:16.693953"
+    },
+    {
+      "url": "https://www.notion.so/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 12,
+      "extracted_at": "2025-08-13T17:55:16.693955"
+    },
+    {
+      "url": "https://otter.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 13,
+      "extracted_at": "2025-08-13T17:55:16.693956"
+    },
+    {
+      "url": "https://perplexity.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 14,
+      "extracted_at": "2025-08-13T17:55:16.693957"
+    },
+    {
+      "url": "https://scribe.ai/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 15,
+      "extracted_at": "2025-08-13T17:55:16.693958"
+    },
+    {
+      "url": "https://blaze.today/privacy/",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 16,
+      "extracted_at": "2025-08-13T17:55:16.693959"
+    },
+    {
+      "url": "https://tldrthis.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 17,
+      "extracted_at": "2025-08-13T17:55:16.693960"
+    },
+    {
+      "url": "https://todoist.com/privacy",
+      "source_sheet": "AI Browser Extensions",
+      "source_column": "privacy_policy_url",
+      "row_index": 18,
+      "extracted_at": "2025-08-13T17:55:16.693961"
+    },
+    {
+      "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "source_sheet": "DB Other considerations",
+      "source_column": "Youtube video categories to consider for database grouping and research",
+      "row_index": 26,
+      "extracted_at": "2025-08-13T17:55:16.874609"
+    }
+  ]
+}

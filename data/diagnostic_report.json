@@ -1,0 +1,4124 @@
+{
+  "YouTube Videos": {
+    "sheet_name": "YouTube Videos",
+    "rows": 61,
+    "columns": 12,
+    "empty_cells": "0",
+    "potential_urls": {
+      "Video URL": [
+        "https://www.youtube.com/watch?v=pgEdPvOsWsY",
+        "https://www.youtube.com/watch?v=OchvMzwmAdg",
+        "https://www.youtube.com/watch?v=YgvL0dA_2Pg",
+        "https://www.youtube.com/watch?v=JYtZ2zsdE_s",
+        "https://www.youtube.com/watch?v=nVyD6THcvDQ",
+        "www.youtube.com/watch?v=KrV6ldHymwQ",
+        "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+        "www.youtube.com/watch?v=gl0jwZfd5MY",
+        "https://www.youtube.com/watch?v=lLprprtHfts",
+        "www.youtube.com/watch?v=Fv6L_dJgtg8",
+        "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+        "www.youtube.com/watch?v=RNODXga669Q",
+        "https://www.youtube.com/watch?v=fSRd7CbMls0",
+        "https://www.youtube.com/watch?v=pBdjGd-inmE",
+        "www.youtube.com/watch?v=upDOltxNRqQ",
+        "https://www.youtube.com/watch?v=KrV6ldHymwQ",
+        "https://www.youtube.com/watch?v=LbRLCjTjmhg",
+        "www.youtube.com/watch?v=LbRLCjTjmhg",
+        "www.youtube.com/watch?v=JYtZ2zsdE_s",
+        "com",
+        "www.youtube.com/watch?v=SGRX7crXpV8",
+        "www.youtube.com/watch?v=Tp_TX4UWZf4",
+        "https://www.youtube.com/watch?v=riO3e-FBieA",
+        "https://www.youtube.com/watch?v=Yh2wG8sVv7I",
+        "www.youtube.com/watch?v=p09yRj47kNM",
+        "www.youtube.com/watch?v=nuEhBT31KQw",
+        "https://www.youtube.com/watch?v=0Kr1eh1wwb8",
+        "https://www.youtube.com/watch?v=upDOltxNRqQ",
+        "https://www.youtube.com/watch?v=RNODXga669Q",
+        "https://www.youtube.com/watch?v=HlolIHMBg7w",
+        "https://www.youtube.com/watch?v=IjRt9klqY4Y",
+        "https://www.youtube.com/watch?v=vzaTs6_vkh8",
+        "www.youtube.com/watch?v=QnZYrD5ia7c",
+        "www.youtube.com/watch?v=aO-HoPDUges",
+        "https://www.youtube.com/watch?v=Tp_TX4UWZf4",
+        "https://www.youtube.com/watch?v=5i2Hn8OG94o",
+        "www.youtube.com/watch?v=I4fQqGeU9HQ",
+        "www.youtube.com/watch?v=0Kr1eh1wwb8",
+        "www.youtube.com/watch?v=riO3e-FBieA",
+        "www.youtube.com/watch?v=iadTw0HwfNA",
+        "www.youtube.com/watch?v=qU3fmidNbJE",
+        "https://www.youtube.com/watch?v=v7i4mTHSym8",
+        "https://www.youtube.com/watch?v=QnZYrD5ia7c",
+        "https://www.youtube.com/watch?v=iadTw0HwfNA",
+        "https://www.youtube.com/watch?v=zsg50mC7opk",
+        "www.youtube.com/watch?v=CxbHw93oWP0",
+        "https://www.youtube.com/watch?v=gl0jwZfd5MY",
+        "https://www.youtube.com/watch?v=IyjCvUlxbs8",
+        "www.youtube.com/watch?v=LPZh9BOjkQs",
+        "https://www.youtube.com/watch?v=R8zCOp5WyLk",
+        "https://www.youtube.com/watch?v=zWEV2aE4RMg",
+        "www.youtube.com/watch?v=7xTGNNLPyMI",
+        "www.youtube.com/watch?v=9GZ1MugrDAc",
+        "https://www.youtube.com/watch?v=nuEhBT31KQw",
+        "www.youtube.com/watch?v=fSRd7CbMls0",
+        "www.youtube.com/watch?v=W0v1GI-aPhM",
+        "https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+        "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+        "https://www.youtube.com/watch?v=BCW-wrDzWCs",
+        "https://www.youtube.com/watch?v=2D72MYTqUbE",
+        "https://www.youtube.com/watch?v=Fv6L_dJgtg8",
+        "www.youtube.com/watch?v=r5KLE6rUYCs&t=768s",
+        "https://www.youtube.com/watch?v=9GZ1MugrDAc",
+        "www.youtube.com/watch?v=5i2Hn8OG94o",
+        "https://youtu.be/3cvczHJSRNs",
+        "https://www.youtube.com/watch?v=ZS0j-BtNoms",
+        "https://www.youtube.com/watch?v=SGRX7crXpV8",
+        "www.youtube.com/watch?v=eW53T_6WQis",
+        "https://www.youtube.com/watch?v=dX9MJM5EokE",
+        "www.youtube.com/watch?v=wjZofJX0v4M&t=77s",
+        "www.youtube.com/watch?v=IyjCvUlxbs8",
+        "www.youtube.com/watch?v=cMuif_hJGPI",
+        "www.youtube.com/watch?v=dX9MJM5EokE",
+        "www.youtube.com/watch?v=GFfLbOs66Ck",
+        "www.youtube.com/watch?v=p8eYHO07o6E",
+        "https://www.youtube.com/watch?v=duGOA6ZiGtE",
+        "www.youtube.com/watch?v=eUe9sh4aDBw",
+        "www.youtube.com/watch?v=Yh2wG8sVv7I",
+        "www.youtube.com/watch?v=I4uHE_DhaWE",
+        "https://www.youtube.com/watch?v=aO-HoPDUges",
+        "https://www.youtube.com/watch?v=p8eYHO07o6E",
+        "https://www.youtube.com/watch?v=V4x3L6Va7vs",
+        "www.youtube.com/watch?v=duGOA6ZiGtE",
+        "www.youtube.com/watch?v=ZS0j-BtNoms",
+        "www.youtube.com/watch?v=EWvNQjAaOHw",
+        "www.youtube.com/watch?v=R8zCOp5WyLk",
+        "www.youtube.com/watch?v=lLprprtHfts",
+        "https://www.youtube.com/watch?v=1wTul0NjBpc",
+        "https://www.youtube.com/watch?v=r5KLE6rUYCs&t=768s",
+        "www.youtube.com/watch?v=2D72MYTqUbE",
+        "www.youtube.com/watch?v=zsg50mC7opk",
+        "https://www.youtube.com/watch?v=p09yRj47kNM",
+        "www.youtube.com/watch?v=vzaTs6_vkh8",
+        "www.youtube.com/watch?v=v7i4mTHSym8",
+        "www.youtube.com/watch?v=OchvMzwmAdg",
+        "https://www.youtube.com/watch?v=eW53T_6WQis",
+        "https://www.youtube.com/watch?v=I4uHE_DhaWE",
+        "https://www.youtube.com/watch?v=CxbHw93oWP0",
+        "www.youtube.com/watch?v=pgEdPvOsWsY",
+        "https://www.youtube.com/watch?v=qU3fmidNbJE",
+        "www.youtube.com/watch?v=BCW-wrDzWCs",
+        "https://www.youtube.com/watch?v=W0v1GI-aPhM",
+        "https://www.youtube.com/watch?v=eUe9sh4aDBw",
+        "www.youtube.com/watch?v=zWEV2aE4RMg",
+        "www.youtube.com/watch?v=nVyD6THcvDQ",
+        "https://www.youtube.com/watch?v=bIxbpIwYTXI",
+        "https://www.youtube.com/watch?v=cMuif_hJGPI",
+        "www.youtube.com/watch?v=ixc_51A6dOw",
+        "www.youtube.com/watch?v=V4x3L6Va7vs",
+        "https://www.youtube.com/watch?v=I4fQqGeU9HQ",
+        "www.youtube.com/watch?v=bIxbpIwYTXI",
+        "www.youtube.com/watch?v=pBdjGd-inmE",
+        "https://www.youtube.com/watch?v=ixc_51A6dOw",
+        "www.youtube.com/watch?v=1wTul0NjBpc",
+        "www.youtube.com/watch?v=YgvL0dA_2Pg",
+        "https://www.youtube.com/watch?v=wjZofJX0v4M&t=77s",
+        "www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+        "https://www.youtube.com/watch?v=GFfLbOs66Ck",
+        "www.youtube.com/watch?v=HlolIHMBg7w",
+        "www.youtube.com/watch?v=IjRt9klqY4Y"
+      ],
+      "Video Summary": [
+        "com"
+      ],
+      "Structured Detailed Overview": [
+        "com",
+        "net",
+        "io"
+      ]
+    },
+    "column_analysis": {
+      "Video Title": {
+        "non_empty": 61,
+        "unique_values": 60,
+        "sample_values": [
+          "Every Essential AI Skill in 25 Minutes (2025)",
+          "Google's 8 Hour AI Essentials Course In 15 Minutes",
+          "AI Agents Fundamentals In 21 Minutes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Video URL": {
+        "non_empty": 61,
+        "unique_values": 60,
+        "sample_values": [
+          "https://www.youtube.com/watch?v=nuEhBT31KQw",
+          "https://www.youtube.com/watch?v=0Kr1eh1wwb8",
+          "https://www.youtube.com/watch?v=qU3fmidNbJE"
+        ],
+        "has_urls": true,
+        "url_count": 120,
+        "url_samples": [
+          "https://www.youtube.com/watch?v=pgEdPvOsWsY",
+          "https://www.youtube.com/watch?v=OchvMzwmAdg",
+          "https://www.youtube.com/watch?v=YgvL0dA_2Pg"
+        ]
+      },
+      "Channel / Creator": {
+        "non_empty": 61,
+        "unique_values": 26,
+        "sample_values": [
+          "Tina Huang",
+          "Tina Huang",
+          "Tina Huang"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Publish Date": {
+        "non_empty": 61,
+        "unique_values": 54,
+        "sample_values": [
+          "2025-06-12",
+          "2024-10-28",
+          "2025-02-16"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Duration (in mins)": {
+        "non_empty": 61,
+        "unique_values": 42,
+        "sample_values": [
+          "25 mins",
+          "15 mins",
+          "21 mins"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Video Summary": {
+        "non_empty": 61,
+        "unique_values": 61,
+        "sample_values": [
+          "A comprehensive \"cliffnotes\" (summary) video covering everything you need to know about AI in 2025. It starts with key definitions and distinctions between general AI, machine learning, and generative AI (GenAI), citing popular models like GPT-4, Gemini, and Claude. It progresses to practical skills, including an in-depth guide to prompt engineering with memorable mnemonics and frameworks, advanced topics like building and deploying AI agents, and a hands-on approach to \"AI-assisted coding\" or \"vibe coding.\" The content includes practical frameworks for each topic and recommendations for tools at different skill levels, alongside industry insights and forward-looking trends. There are regular knowledge checks and references to other resources, making it pedagogically structured.",
+          "This is a detailed, practical, and accessible summary of Google's AI Essentials course. The creator concisely walks through the five core modules: Introduction to AI, Maximizing Productivity with AI Tools, Prompt Engineering, Responsible AI, and Staying Ahead of the AI Curve. The video distills definitions, highlights best practices (such as human-in-the-loop approaches and recognizing model limitations), gives actionable advice on prompt engineering (including iterative approaches, shot prompting, and chain-of-thought techniques), and emphasizes responsible AI use by explaining key harms like bias and representation issues. Supplementary resources and a quick assessment are provided to cement core takeaways.",
+          "This video provides a comprehensive, practical introduction to AI agents, with a focus on agentic workflows, multi-agent architectures, relevant design patterns, and practical build examples. The content is structured to help learners understand what AI agents are, how they're different from traditional one-shot AI tasks, and important agentic design patterns: reflection, tool use, planning & reasoning, and multi-agent systems. The transcript also introduces multi-agent patterns\u2014sequential, hierarchical, hybrid, parallel, and asynchronous\u2014and includes hands-on guidance for building AI agents in no-code environments. The closing section offers business-focused advice and identifies opportunities in AI agent development by drawing parallels with the SaaS industry. The presenter uses clear mnemonics and practical workflow examples (such as integrating agents with Telegram and Google Calendar) while connecting theory and industry trends."
+        ],
+        "has_urls": true,
+        "url_count": 1,
+        "url_samples": [
+          "com"
+        ]
+      },
+      "Topic": {
+        "non_empty": 61,
+        "unique_values": 8,
+        "sample_values": [
+          "Generative AI Concepts, LLMs (Large Language Models), Prompt Engineering, AI Applications (Finance / Automation)",
+          "AI Fundamentals (with significant emphasis also on Prompt Engineering and Generative AI Concepts)",
+          "AI Applications (Finance / Automation)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Difficulty Level": {
+        "non_empty": 61,
+        "unique_values": 2,
+        "sample_values": [
+          "Intermediate+",
+          "Beginner",
+          "Intermediate+"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Quality Score": {
+        "non_empty": 61,
+        "unique_values": 3,
+        "sample_values": [
+          "9",
+          "8",
+          "9"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Recommended Use": {
+        "non_empty": 61,
+        "unique_values": 3,
+        "sample_values": [
+          "Intro Module",
+          "Intro Module",
+          "Supplement"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Number of Views": {
+        "non_empty": 61,
+        "unique_values": 61,
+        "sample_values": [
+          "226,701 views",
+          "498,198 views",
+          "1,246,714 views"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Structured Detailed Overview": {
+        "non_empty": 61,
+        "unique_values": 61,
+        "sample_values": [
+          "Title Section\nArtificial Intelligence: Video Session \u2013 Comprehensive Guide to AI Knowledge in 2025\n\nSpeaker-Aligned Conceptual Capture\n\n1. Introduction and Overview of AI Concepts\n- The speaker intends to provide an encompassing overview of Artificial Intelligence (AI) concepts aimed at moving viewers from beginner to advanced levels. The session is structured into multiple sections, each addressing crucial AI topics, and will include evaluations for viewers to reinforce learning.\n\n2. Structure and Sponsorship\n- The video will cover basic AI definitions, hot topics like prompting and agents, AI-assisted coding, and emerging technologies ahead of 2025. It is partially sponsored by Retool.\n\n3. Defining Artificial Intelligence\n- Artificial Intelligence is defined as computer programs capable of executing tasks that typically necessitate human intelligence. Distinct from traditional AI (machine learning), today's focus is on Generative AI, which creates content across various media. Popular examples include large language models (LLMs) like OpenAI's GPT, Google's Gemini, and Anthropic's Claude. These models are increasingly multimodal, processing and outputting diverse media types.\n\n4. Quiz and Further Learning\n- An immediate quiz gauges understanding of AI basics. Viewers are encouraged to explore in-depth resources such as condensed courses on AI essentials and responsible usage.\n\n5. Prompting and Its Importance\n- Prompting involves giving specific inputs to AI tools to achieve desired outcomes. It's essential for effective communication with AI, underpinning all advanced skills. Viewers are introduced to mnemonic frameworks\u2014'Tiny Crabs Ride Enormous Iguanas\u2019 and \u2018Ramen Saves Tragic Idiots\u2019\u2014as strategic approaches to improve prompting skills by adding context, references, and iterating based on AI responses.\n\n6. The Role of AI Agents\n- AI agents are software equipped to perform user-specific tasks autonomously. While not all-encompassing, they handle routine queries effectively. There is significant investment in developing agents that fulfill roles akin to those in existing SaaS models, evolving into domain-specific AI agents. Key components for building AI agents are outlined, including models, tools, knowledge, memory, audio interaction, safety guardrails, and orchestration frameworks.\n\n7. AI-Assisted Coding and 'Vibe Coding'\n- 'Vibe coding,' a concept for developing applications through AI by describing desired outcomes, is gaining traction. The session introduces a five-step framework (tiny ferrets carry dangerous code) for engaging with AI in coding tasks, emphasizing the importance of product requirements, frameworks, version control, debugging, and context provision.\n\n8. Future Outlook and Industry Trends\n- The rapid evolution of AI technologies requires focusing on integration into existing workflows rather than constant tracking of new releases. Key trends include enhanced workflow integration, AI-assisted productivity, the rise of command line tools, and AI agents' potential in revolutionizing software services. Companies are encouraged to integrate AI for enhanced user experience and operational efficiency.\n\nThe session concludes by inciting viewers to consider AI\u2019s transformative potential for personal projects and businesses, highlighting the importance of staying informed about foundational AI knowledge and strategic directions. An assessment at the end encourages engagement and reflection on the covered content.",
+          "Title Section\nGoogle's AI Essentials Course: Overview and Key Concepts\n\nSpeaker-Aligned Conceptual Capture\n\nCourse Structure Overview\nThe course consists of five modules:\n1. Introduction to AI, which focuses on fundamental definitions.\n2. Maximizing Productivity with AI Tools, showcasing potential AI applications.\n3. Prompt Engineering, offering insights into effective interaction with AI.\n4. How to Use AI Responsibly, emphasizing ethical considerations.\n5. Staying Ahead of the Curve, preparing participants to keep up with AI advancements.\n\nModule 1: Introduction to AI\nDefining Artificial Intelligence\nArtificial intelligence refers to computer programs performing cognitive tasks, typically associated with human intelligence. Examples include Google Maps and YouTube's recommendation system.\nMachine Learning\nMachine learning\u2014 a subset of AI\u2014involves programs analyzing data to make decisions or predictions, like assessing if an apple is ripe based on characteristics learned from multiple examples.\nGenerative AI\nThis course highlights generative AI, capable of creating new content like text and images, with Google's Gemini as a given example.\n\nModule 2: Maximizing Productivity with AI Tools\nPrompting\nPrompting is the primary method of interacting with AI models. The way prompts are crafted significantly influences the quality of AI output.\nHuman-In-The-Loop Approach\nGoogle advocates a human-in-the-loop approach, where humans remain integral to decision-making processes, ensuring AI outputs are evaluated before being applied.\nAI Limitations\nTwo common issues: AI's knowledge cutoff date and hallucinations\u2014outputting false information as the AI lacks updated data.\n\nModule 3: Prompt Engineering\nEffective Prompting\nThe course provides practical tips on designing clear, specific prompts, such as providing context and explicitly stating desired output formats.\nIterative Prompting\nPrompting should be approached as an iterative process, refining prompts to achieve desired outputs.\nExample-based Prompting\nUsing examples (shots) can refine AI responses. Zero-shot involves no examples, while few-shot includes several to guide AI's output.\nChain of Thought Prompting\nA technique for complex tasks by breaking down processes into subtasks, helping the AI understand and provide precise outputs.\n\nModule 4: Responsible AI Use\nAI Harms\nAwareness of potential AI-induced harms, such as quality of service harm and representation harm, is crucial.\nAddressing Bias\nIncorporating diverse representation in AI development and soliciting user feedback are ways to minimize biases and negative impacts.\n\nModule 5: Staying Ahead of the Curve\nThe module encourages staying informed about AI developments, though it lacks practical advice compared to other sections.\n\nCourse Assessment\nParticipants are encouraged to conduct an assessment, reinforcing knowledge retention through active recall strategies.\n\nClosing Commentary\nThe speaker appreciates viewer feedback regarding the course format and efforts involved in creating the content. They express willingness to explore other topics based on viewer interest.\n\nNote: Each module is referenced as per the speaker's breakdown, maintaining fidelity to the sequence of their presentation.",
+          "Title Section\nAI Agents: Understanding the Basics \u2013 Multi-Agent Architectures and Design Patterns\n\nSpeaker-Aligned Conceptual Capture\n\nIntroduction and Structure\nThe speaker embarked on a comprehensive exploration of AI agents, completing multiple courses, writing numerous papers, and watching several YouTube videos. This effort culminated in over 200 pages of notes. The speaker intends to convey the core insights from these findings, highlighting agentic workflows, multi-agent architectures, and practical applications. Viewers are encouraged to engage with an assessment at the end of the video to solidify their understanding.\n\nDefining AI Agents\nThe term \"AI agents\" is often misunderstood due to its novelty. The speaker clarifies the distinction between simple, direct AI prompts and the more complex, iterative agentic workflows.\n\n1. Non-Agentic Workflows: These involve simple, direct requests to AI, like asking ChatGPT for an essay without iterative guidance.\n2. Agentic Workflows: These involve a breakdown of tasks into iterative processes, allowing for revisions and continuous improvement.\n3. Autonomous AI Agents: An advanced stage where an AI independently determines steps and uses tools to refine outcomes. Current developments are not fully autonomous but show rapid progress in achieving this level.\n\nAccepted Agentic Design Patterns\nThe speaker emphasizes four widely recognized agentic design patterns for enhancing AI functionality.\n\n1. Reflection: Involves the AI critically reviewing its outputs, guided by user prompts, to enhance efficiency and accuracy.\n2. Tool Use: Providing AI with tools like web search capabilities boosts its ability to perform complex tasks like compiling reviews or executing code.\n3. Planning and Reasoning: AI determines the steps and tools needed to complete tasks, incorporating models for analysis and synthesis.\n4. Multi-Agent Systems: Different AIs specialize in tasks akin to human teams, optimizing efficiency through role specialization.\n\nExemplifying Agentic Patterns\nThe speaker illustrates practical implementations of agentic design patterns, such as AI-powered research assistants, writers, and coders, enhancing productivity through prompt engineering and structured workflows.\n\nMulti-Agent Design Patterns: Crash Course\nExploration includes introductory concepts and detailed practices emphasizing multi-agent systems:\n\n1. Single AI Agent Building Blocks: Each agent has a task, answer format, model, and tools.\n2. Simple Multi-Agent Systems: Pairing agents like writers and editors to collaboratively achieve tasks, maximizing efficiency.\n3. Complex Multi-Agent Frameworks: \nSequential Patterns: Agents work in an assembly-line fashion.\nHierarchical Systems: Manager agents oversee specialized sub-agents.\nHybrid Systems: Combine sequential and hierarchical layouts, crucial in dynamic environments like autonomous vehicles.\nParallel and Asynchronous Systems: Multiple agents operate independently or in staggered timelines, improving efficiency and flexibility in scenarios like cybersecurity.\n\nPractical Implementation and No-Code Solutions\nThe speaker presents practical strategies for developing AI agent systems, even without coding skills, through tools like n8n, offering examples of task prioritization and calendar management via Telegram-based AI assistants.\n\nBusiness Opportunities\nThe speaker identifies opportunities for AI agent development, emphasizing that every SaaS company has the potential for an AI agent counterpart. This revelation guides entrepreneurs toward untapped business models in AI.\n\nConclusion\nThe speaker concludes with a call to action for viewers to identify AI agent ideas relevant to their interests or industries and invites them to complete an assessment to measure their understanding of the material covered."
+        ],
+        "has_urls": true,
+        "url_count": 3,
+        "url_samples": [
+          "com",
+          "net",
+          "io"
+        ]
+      }
+    },
+    "issues": []
+  },
+  "YouTube Channels": {
+    "sheet_name": "YouTube Channels",
+    "rows": 43,
+    "columns": 8,
+    "empty_cells": "18",
+    "potential_urls": {
+      "Channel": [
+        "DeepLearning.AI",
+        "AI"
+      ],
+      "Channel URL": [
+        "www.youtube.com/@freecodecamp",
+        "www.youtube.com/@deeplearningai",
+        "www.youtube.com/@aiadvantage",
+        "https://www.youtube.com/@SkillLeapAI",
+        "www.youtube.com/@TechWithTim",
+        "www.youtube.com/@CodeWithHarry",
+        "www.youtube.com/@MachineLearningExplained",
+        "https://www.youtube.com/@AICoffeeBreak",
+        "www.youtube.com/@coreyms",
+        "https://www.youtube.com/@TechWithTim",
+        "www.youtube.com/@programmingwithmosh",
+        "www.youtube.com/@SirajRaval",
+        "https://www.youtube.com/@aiadvantage",
+        "https://www.youtube.com/@sentdex",
+        "https://www.youtube.com/@GUVI",
+        "https://www.youtube.com/@freecodecamp",
+        "https://www.youtube.com/@matthew_berman",
+        "https://www.youtube.com/@MachineLearningExplained",
+        "www.youtube.com/@iNeuronai",
+        "www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw",
+        "com",
+        "www.youtube.com/@TechWorldwithNana",
+        "https://www.youtube.com/@sunnysavita10",
+        "www.youtube.com/@GUVI",
+        "https://www.youtube.com/@aiexplained-official",
+        "https://www.youtube.com/@machinelearningtv",
+        "www.youtube.com/@TheRoyalInstitution",
+        "https://www.youtube.com/@krishnaik06",
+        "www.youtube.com/@YannicKilcher",
+        "www.youtube.com/@coursera",
+        "www.youtube.com/@iamAImaster",
+        "https://www.youtube.com/@programmingwithmosh",
+        "www.youtube.com/@statquest",
+        "www.youtube.com/@sunnysavita10",
+        "www.youtube.com/@matthew_berman",
+        "https://www.youtube.com/@MattVidPro",
+        "https://www.youtube.com/@edxonline",
+        "https://www.youtube.com/@cs50",
+        "www.youtube.com/@MattVidPro",
+        "https://www.youtube.com/@OpenAI",
+        "www.youtube.com/@cs50",
+        "https://www.youtube.com/@YannicKilcher",
+        "https://www.youtube.com/@googlecloudtech",
+        "www.youtube.com/@TwoMinutePapers",
+        "https://www.youtube.com/@IBMTechnology",
+        "https://www.youtube.com/@TheRoyalInstitution",
+        "https://www.youtube.com/@WhatsAI",
+        "www.youtube.com/@datasciencedojo",
+        "www.youtube.com/@aiexplained-official",
+        "www.youtube.com/@googlecloudtech",
+        "https://www.youtube.com/@coreyms",
+        "www.youtube.com/@AICoffeeBreak",
+        "www.youtube.com/@edxonline",
+        "https://www.youtube.com/@dataschool",
+        "www.youtube.com/@stanfordonline",
+        "https://www.youtube.com/@stanfordonline",
+        "www.youtube.com/@TinaHuang1",
+        "www.youtube.com/@OpenAI",
+        "www.youtube.com/@dataschool",
+        "www.youtube.com/@machinelearningtv",
+        "https://www.youtube.com/@SirajRaval",
+        "www.youtube.com/@SkillLeapAI",
+        "https://www.youtube.com/@deeplearningai",
+        "https://www.youtube.com/@coursera",
+        "www.youtube.com/@sentdex",
+        "https://www.youtube.com/@iamAImaster",
+        "https://www.youtube.com/@aiDotEngineer",
+        "https://www.youtube.com/@TinaHuang1",
+        "https://www.youtube.com/@TechWorldwithNana",
+        "https://www.youtube.com/@datasciencedojo",
+        "https://www.youtube.com/@mitocw",
+        "www.youtube.com/@aiDotEngineer",
+        "www.youtube.com/@PythonEngineer",
+        "www.youtube.com/@IBMTechnology",
+        "https://www.youtube.com/channel/UCHB9VepY6kYvZjj0Bgxnpbw",
+        "www.youtube.com/@WhatsAI",
+        "www.youtube.com/@anthropic-ai",
+        "https://www.youtube.com/@iNeuronai",
+        "www.youtube.com/@mitocw",
+        "https://www.youtube.com/@PythonEngineer",
+        "https://www.youtube.com/@CodeWithHarry",
+        "https://www.youtube.com/@TwoMinutePapers",
+        "https://www.youtube.com/@statquest",
+        "www.youtube.com/@krishnaik06",
+        "https://www.youtube.com/@anthropic-ai"
+      ]
+    },
+    "column_analysis": {
+      "Channel": {
+        "non_empty": 42,
+        "unique_values": 40,
+        "sample_values": [
+          "MIT OpenCourseWare",
+          "Stanford Online",
+          "What's AI by Louis Bouchard"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "DeepLearning.AI",
+          "AI"
+        ]
+      },
+      "Channel URL": {
+        "non_empty": 43,
+        "unique_values": 42,
+        "sample_values": [
+          "https://www.youtube.com/@mitocw",
+          "https://www.youtube.com/@stanfordonline",
+          "https://www.youtube.com/@WhatsAI"
+        ],
+        "has_urls": true,
+        "url_count": 85,
+        "url_samples": [
+          "www.youtube.com/@freecodecamp",
+          "www.youtube.com/@deeplearningai",
+          "www.youtube.com/@aiadvantage"
+        ]
+      },
+      "Content Focus": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Full MIT course lectures across CS, math, engineering; curated playlists and complete series.",
+          "Lectures, talks, and course excerpts from Stanford; includes AI, CS, and professional education.",
+          "Digestible AI news, paper summaries, and tutorials with practical takeaways."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Audience": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Serious learners and professionals who want university\u2011level courses free.",
+          "Intermediate to advanced learners; exec education audience.",
+          "AI\u2011curious beginners to working professionals who want fast updates."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Formats & Cadence": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Semester\u2011length lecture series; consistent archival publishing; playlists per course.",
+          "Keynotes, lecture series, shorter highlights; steady but event\u2011driven cadence.",
+          "8\u201320 min explainers; weekly cadence plus shorts."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Strengths": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "World\u2011class academic rigor; comprehensive syllabi often mirrored as playlists.",
+          "Prestige speakers and cutting\u2011edge topics; strong production.",
+          "Clear, friendly breakdowns; active with timely topics."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Caveats / Watch-first": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Time\u2011intensive; lecture format over hands\u2011on coding.",
+          "Not always full courses; points to paid programs.",
+          "Less deep math; breadth over depth\u2014use as a primer."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Category": {
+        "non_empty": 40,
+        "unique_values": 15,
+        "sample_values": [
+          "University / Open Education",
+          "University / Open Education",
+          "AI News & Commentary"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Cert Courses Clean": {
+    "sheet_name": "Cert Courses Clean",
+    "rows": 65,
+    "columns": 15,
+    "empty_cells": "237",
+    "potential_urls": {
+      "Hosting Platform": [
+        "Finetuning Large Language Models - DeepLearning.AI",
+        "ChatGPT Prompt Engineering for Developers - DeepLearning.AI",
+        "Reinforcement Learning From Human Feedback - DeepLearning.AI",
+        "Quantization in Depth - DeepLearning.AI",
+        "Preprocessing Unstructured Data for LLM Applications - DeepLearning.AI",
+        "Understanding and Applying Text Embeddings - DeepLearning.AI",
+        "LangChain Chat with Your Data - DeepLearning.AI",
+        "Knowledge Graphs for RAG - DeepLearning.AI",
+        "Open Source Models with Hugging Face - DeepLearning.AI",
+        "Building Applications with Vector Databases - DeepLearning.AI",
+        "Building Systems with the ChatGPT API - DeepLearning.AI",
+        "Generative AI with LLMs by AWS & DeepLearning.AI | Coursera",
+        "Quantization Fundamentals with Hugging Face - DeepLearning.AI",
+        "AI",
+        "Vector Databases: from Embeddings to Applications - DeepLearning.AI",
+        "com",
+        "Prompt Engineering with Llama 2 & 3 - DeepLearning.AI",
+        "JavaScript RAG Web Apps with LlamaIndex - DeepLearning.AI",
+        "DeepLearning.AI"
+      ],
+      "Course Name": [
+        "https://www.boisestate.edu/news/2025/02/28/sass-launches-free-artificial-intelligence-course-for-seniors/",
+        "https://www.coursera.org/professional-certificates/ibm-data-science",
+        "www.deeplearning.ai/short-courses/preprocessing-unstructured-data-for-llm-applications/",
+        "https://www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+        "https://www.linkedin.com/learning/paths/applying-generative-ai-as-a-business-professional",
+        "https://huggingface.co/learn/nlp-course/chapter1/1",
+        "www.coursera.org/learn/introduction-to-ai",
+        "https://academy.hubspot.com/courses/ai-for-marketers",
+        "https://www.coursera.org/learn/introduction-to-ai",
+        "https://stanford-cs324.github.io/winter2022/",
+        "http://learn.deeplearning.ai/langchain-chat-with-your-data/",
+        "https://www.elementsofai.com",
+        "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+        "com",
+        "ai",
+        "https://zapier.com/blog/best-ai-courses/",
+        "www.cloudskillsboost.google/paths/118/course_templates/536",
+        "https://www.vktr.com/ai-upskilling/10-top-ai-certifications-for-pros-without-technical-backgrounds",
+        "https://rycolab.io/classes/llm-s23/",
+        "www.cloudskillsboost.google/course_templates/554",
+        "https://www.coursera.org/learn/introduction-to-generative-ai",
+        "www.coursera.org/specializations/prompt-engineering",
+        "https://abilitynet.org.uk/webinars/introduction-ai-older-people",
+        "https://www.deeplearning.ai/short-courses/javascript-rag-web-apps-with-llamaindex/",
+        "https://www.cloudskillsboost.google/paths/118",
+        "https://www.deeplearning.ai/short-courses/preprocessing-unstructured-data-for-llm-applications/",
+        "www.coursera.org/learn/prompt-engineering",
+        "www.vktr.com/ai-upskilling/10-top-ai-certifications-for-pros-without-technical-backgrounds",
+        "www.coursera.org/professional-certificates/google-data-analytics",
+        "https://www.coursera.org/articles/how-to-learn-artificial-intelligence",
+        "https://learn.deeplearning.ai/chatgpt-prompt-eng/lesson/1/introduction",
+        "www.coursera.org/professional-certificates/ibm-data-science",
+        "https://www.coursera.org/specializations/ai-for-business-wharton",
+        "edu",
+        "www.linkedin.com/learning/paths/applying-generative-ai-as-a-business-professional",
+        "https://www.deeplearning.ai/short-courses/open-source-models-hugging-face/",
+        "www.deeplearning.ai/short-courses/javascript-rag-web-apps-with-llamaindex/",
+        "https://learn.deeplearning.ai/chatgpt-building-system",
+        "www.boisestate.edu/news/2025/02/28/sass-launches-free-artificial-intelligence-course-for-seniors/",
+        "https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-chat-and-channels-cccccca2-9dc8-49a9-ab76-b1a8ee21486c",
+        "www.deeplearning.ai/short-courses/google-cloud-vertex-ai/",
+        "https://www.coursera.org/specializations/prompt-engineering",
+        "www.deeplearning.ai/short-courses/knowledge-graphs-rag/",
+        "https://www.cloudskillsboost.google/paths/118/course_templates/536",
+        "www.coursera.org/learn/essentials-of-prompt-engineering",
+        "https://www.coursera.org/learn/ai-for-everyone",
+        "https://codekidz.ai/lesson-intro/generative-a-362093",
+        "https://www.cloudskillsboost.google/paths/118/course_templates/539",
+        "https://community.deeplearning.ai/",
+        "https://www.deeplearning.ai/short-courses/google-cloud-vertex-ai/",
+        "https://learnprompting.org/courses/chatgpt-for-everyone",
+        "www.cloudskillsboost.google/paths/118",
+        "https://www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/",
+        "https://learn.deeplearning.ai/building-applications-vector-databases",
+        "www.cs.princeton.edu/courses/archive/fall22/cos597G/",
+        "www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/",
+        "www.deeplearning.ai/short-courses/quantization-fundamentals-with-hugging-face/",
+        "org",
+        "https://www.deeplearning.ai/short-courses/knowledge-graphs-rag/",
+        "https://learn.activeloop.ai/courses/rag",
+        "https://www.coursera.org/learn/generative-ai-with-llms",
+        "io",
+        "https://www.deeplearning.ai/short-courses/prompt-engineering-with-llama-2/",
+        "https://learn.deeplearning.ai/reinforcement-learning-from-human-feedback",
+        "www.deeplearning.ai/short-courses/open-source-models-hugging-face/",
+        "www.elementsofai.com/",
+        "https://www.deeplearning.ai/short-courses/quantization-fundamentals-with-hugging-face/",
+        "www.promptingguide.ai/",
+        "https://www.elementsofai.com/",
+        "https://professionalonline2.mit.edu/no-code-artificial-intelligence-machine-learning-program",
+        "https://www.deeplearning.ai/short-courses/quantization-in-depth/",
+        "www.coursera.org/articles/how-to-learn-artificial-intelligence",
+        "https://cloud.google.com/training/machinelearning-ai",
+        "www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+        "www.deeplearning.ai/short-courses/quantization-in-depth/",
+        "www.coursera.org/specializations/ai-for-business-wharton",
+        "https://www.coursera.org/learn/prompt-engineering",
+        "co",
+        "https://www.cs.princeton.edu/courses/archive/fall22/cos597G/",
+        "https://www.cloudskillsboost.google/course_templates/538",
+        "https://alison.com/course/artificial-intelligence-in-operations",
+        "www.coursera.org/learn/generative-ai-with-llms",
+        "www.cloudskillsboost.google/course_templates/538",
+        "https://www.coursera.org/professional-certificates/google-data-analytics",
+        "www.cloudskillsboost.google/paths/118/course_templates/539",
+        "www.coursera.org/learn/ai-for-everyone",
+        "www.coursera.org/learn/introduction-to-generative-ai",
+        "Generative AI with LLMs by AWS & DeepLearning.AI | Coursera",
+        "www.elementsofai.com",
+        "https://www.promptingguide.ai/",
+        "AI",
+        "https://learn.deeplearning.ai/finetuning-large-language-models",
+        "https://www.cloudskillsboost.google/course_templates/554",
+        "https://www.coursera.org/learn/essentials-of-prompt-engineering",
+        "www.deeplearning.ai/short-courses/prompt-engineering-with-llama-2/"
+      ],
+      "Certification Availability": [
+        "Activeloop Learn (learn.activeloop.ai)",
+        "AI",
+        "ai",
+        "DeepLearning.AI Learning Platform",
+        "DeepLearning.AI"
+      ],
+      "Include in Database": [
+        "AI"
+      ],
+      "Direct Link": [
+        "www.coursera.org/learn/essentials-of-prompt-engineering",
+        "https://www.coursera.org/learn/ai-for-everyone",
+        "https://www.coursera.org/professional-certificates/ibm-data-science",
+        "https://www.cloudskillsboost.google/paths/118",
+        "www.cloudskillsboost.google/paths/118",
+        "https://www.coursera.org/learn/prompt-engineering",
+        "co",
+        "www.coursera.org/learn/prompt-engineering",
+        "https://alison.com/course/artificial-intelligence-in-operations",
+        "www.coursera.org/learn/generative-ai-with-llms",
+        "www.coursera.org/professional-certificates/google-data-analytics",
+        "www.coursera.org/professional-certificates/ibm-data-science",
+        "https://www.coursera.org/learn/generative-ai-with-llms",
+        "https://www.coursera.org/professional-certificates/google-data-analytics",
+        "www.coursera.org/learn/introduction-to-ai",
+        "www.coursera.org/learn/ai-for-everyone",
+        "https://www.coursera.org/learn/introduction-to-ai",
+        "www.elementsofai.com",
+        "https://www.elementsofai.com",
+        "com",
+        "https://www.coursera.org/learn/essentials-of-prompt-engineering"
+      ],
+      "Structured Detailed Overview": [
+        "ai",
+        "AI"
+      ],
+      "YES": [
+        "AI"
+      ]
+    },
+    "column_analysis": {
+      "Hosting Platform": {
+        "non_empty": 65,
+        "unique_values": 58,
+        "sample_values": [
+          "Elements of AI",
+          "Coursera",
+          "Coursera"
+        ],
+        "has_urls": true,
+        "url_count": 19,
+        "url_samples": [
+          "Finetuning Large Language Models - DeepLearning.AI",
+          "ChatGPT Prompt Engineering for Developers - DeepLearning.AI",
+          "Reinforcement Learning From Human Feedback - DeepLearning.AI"
+        ]
+      },
+      "Course Name": {
+        "non_empty": 65,
+        "unique_values": 65,
+        "sample_values": [
+          "A free online introduction to artificial intelligence for non-experts",
+          "AI For Everyone | Coursera",
+          "Introduction to Artificial Intelligence (AI) by IBM | Coursera"
+        ],
+        "has_urls": true,
+        "url_count": 95,
+        "url_samples": [
+          "https://www.boisestate.edu/news/2025/02/28/sass-launches-free-artificial-intelligence-course-for-seniors/",
+          "https://www.coursera.org/professional-certificates/ibm-data-science",
+          "www.deeplearning.ai/short-courses/preprocessing-unstructured-data-for-llm-applications/"
+        ]
+      },
+      "Certification Availability": {
+        "non_empty": 63,
+        "unique_values": 27,
+        "sample_values": [
+          "Free Certificate",
+          "Free Certificate",
+          "Paid (free to audit)"
+        ],
+        "has_urls": true,
+        "url_count": 5,
+        "url_samples": [
+          "Activeloop Learn (learn.activeloop.ai)",
+          "AI",
+          "ai"
+        ]
+      },
+      "Certificate Cost (USD)": {
+        "non_empty": 65,
+        "unique_values": 5,
+        "sample_values": [
+          "0",
+          "0",
+          "49"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Estimated Duration": {
+        "non_empty": 25,
+        "unique_values": 16,
+        "sample_values": [
+          "25 -30 hours",
+          "6 hours",
+          "13 hours"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Key Topics Covered": {
+        "non_empty": 65,
+        "unique_values": 57,
+        "sample_values": [
+          "AI concepts, implications, ethics, societal & business impact",
+          "Core AI, data, business cases, AI in society",
+          "Basics, neural nets, machine learning, practical use cases in business"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Target Skill Level": {
+        "non_empty": 65,
+        "unique_values": 58,
+        "sample_values": [
+          "Beginner",
+          "Beginner",
+          "Beginner"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Why It's Highly Rated": {
+        "non_empty": 61,
+        "unique_values": 27,
+        "sample_values": [
+          "Universally accessible, acclaimed, hands-on learning",
+          "World-class instructor, practical for business roles",
+          "Career-aligned, hands-on, recognized by employers"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Include in Database": {
+        "non_empty": 30,
+        "unique_values": 21,
+        "sample_values": [
+          "x",
+          "x",
+          "x"
+        ],
+        "has_urls": true,
+        "url_count": 1,
+        "url_samples": [
+          "AI"
+        ]
+      },
+      "Direct Link": {
+        "non_empty": 65,
+        "unique_values": 12,
+        "sample_values": [
+          "https://www.elementsofai.com",
+          "https://www.coursera.org/learn/ai-for-everyone",
+          "https://www.coursera.org/learn/introduction-to-ai"
+        ],
+        "has_urls": true,
+        "url_count": 21,
+        "url_samples": [
+          "www.coursera.org/learn/essentials-of-prompt-engineering",
+          "https://www.coursera.org/learn/ai-for-everyone",
+          "https://www.coursera.org/professional-certificates/ibm-data-science"
+        ]
+      },
+      "Structured Detailed Overview": {
+        "non_empty": 65,
+        "unique_values": 65,
+        "sample_values": [
+          "Title Section \nUniversity of Helsinki & MinnaLearn: Elements of AI \u2013 A Series of Free Online Courses\n\nCourse-Aligned Content Capture \n\n1. Overview \n- Course Provider: University of Helsinki, MinnaLearn \n- Instructor(s): Not explicitly stated \n- Platform: Various (Global availability in multiple languages) \n- Course Type: Series of free online courses \n- Intended Audience: General public interested in learning about AI, no prior programming or mathematical expertise required for some courses \n- Difficulty Level: Varies by course (Introduction to AI for beginners, Building AI requires some Python knowledge) \n- Estimated Duration: Not specified explicitly, self-paced \n- Time Commitment per Week: Not specified \n- Delivery Format: Theory combined with practical exercises, can be completed at own pace \n- Certification Offered: No certificate explicitly mentioned \n\n2. Learning Objectives \n- Understand what AI is and what it can and cannot do \n- Learn about AI's impact on daily life and future developments \n- Gain foundational knowledge to start creating AI methods \n- Explore AI algorithms (for Building AI course) \n\n3. Module or Week-by-Week Breakdown \n\nPart 1: Introduction to AI \n- Topics Covered: \n- Basics of AI \n- AI's possibilities and limitations \n- Impact of AI on life \n- No complicated math or programming required \n- Key Activities: Theory combined with exercises \n\nPart 2: Building AI \n- Topics: \n- Algorithms that enable AI methods \n- Activities: Practical exercises with an emphasis on coding (some basic Python skills recommended) \n\n4. Tools / Technologies Taught or Used \n- Basic Python programming (recommended for Building AI course) \n\n5. Capstone, Assessments, or Projects \n- Not explicitly stated \n\n6. Notable Features \n- Courses available in multiple languages \n- Emphasis on accessibility without advanced technical prerequisites \n- SCORM package availability for companies' Learning Management Systems \n- Part of a national initiative to increase AI literacy in Finland \n\nNot including any editorial commentary, comparisons, or subjective evaluations.",
+          "Course Title\nDeepLearning.AI: AI for Everyone\n\nCourse-Aligned Content Capture\n\n1. Overview\n- Course Provider: DeepLearning.AI\n- Instructor(s): Top Instructor\n- Platform: Coursera\n- Course Type: Specialization\n- Intended Audience: Non-technical professionals and engineers interested in understanding AI applications in business.\n- Difficulty Level: Introductory\n- Estimated Duration: 4 weeks\n- Time Commitment per Week: Not specified\n- Delivery Format: Video lectures, readings, assignments, quizzes\n- Certification Offered: Yes, Career certificate\n\n2. Learning Objectives\n- Understand AI terminology, such as neural networks, machine learning, deep learning, and data science.\n- Identify what AI realistically can and cannot do.\n- Spot opportunities to apply AI to organizational problems.\n- Experience building machine learning and data science projects.\n- Collaborate effectively with an AI team and strategize AI implementation.\n- Navigate ethical and societal discussions related to AI.\n\n3. Module or Week-by-Week Breakdown\n\n- Module 1: What is AI?\n- Topics Covered:\n- AI terminology\n- Machine learning overview\n- Data understanding\n- Characteristics of an AI company\n- Capabilities and limits of machine learning\n- Non-technical deep learning explanations (optional)\n- Key Activities:\n- Video lectures (71 minutes total)\n- Readings (Total 7 minutes)\n- Assignment: Week 1 Quiz (30 minutes)\n\n- Module 2: Building AI Projects\n- Topics:\n- Machine learning project workflow\n- Data science project workflow\n- Impact of data across job functions\n- Selecting appropriate AI projects\n- Team collaboration in AI\n- Optional technical tools for AI teams\n- Activities:\n- Video lectures (51 minutes total)\n- Reading: Lecture Notes Week 2 (5 minutes)\n- Assignment: Week 2 Quiz (30 minutes)\n\n- Module 3: Building AI In Your Company\n- Topics:\n- AI team roles\n- Case studies (Smart speaker, Self-driving car)\n- AI Transformation Playbook\n- AI pitfalls\n- Initial steps in AI\n- Major AI application areas and techniques (optional)\n- Activities:\n- Video lectures (89 minutes total)\n- Readings (Total 6 minutes)\n- Assignment: Week 3 Quiz (30 minutes)\n\n- Module 4: AI and Society\n- Topics:\n- Realistic AI perspectives\n- AI discrimination/bias and adversarial attacks\n- Adverse uses of AI\n- AI impact on developing economies and jobs\n- Conclusion\n- Activities:\n- Video lectures (50 minutes total)\n- Readings (Total 15 minutes)\n- Assignment: Week 4 Quiz (30 minutes)\n\n4. Tools / Technologies Taught or Used\n- Not specified\n\n5. Capstone, Assessments, or Projects\n- Assignments include quizzes at the end of each module, auto-graded.\n\n6. Notable Features\n- Optional modules and readings add flexibility for learners to explore specific topics in-depth.\n\nThis course provides an introductory understanding of AI, suitable for professionals looking to incorporate AI knowledge into their business strategy.",
+          "Title Section\n\nIBM: Introduction to Artificial Intelligence (AI) \u2013 Professional Certificate\n\nCourse-Aligned Content Capture\n\n1. Overview\n- Course Provider: IBM\n- Instructor(s): Not specified\n- Platform: Coursera\n- Course Type: Professional Certificate\n- Intended Audience: Professionals seeking foundational AI skills\n- Difficulty Level: Beginner\n- Estimated Duration: Varied per module (Total 10\u201312 hours approx.)\n- Time Commitment per Week: Not specified\n- Delivery Format: Video lectures, readings, assignments, labs, quizzes\n- Certification Offered: Yes, shareable career certificate\n\n2. Learning Objectives\n- Understand foundational AI concepts and distinguish AI from augmented intelligence\n- Explore the evolution and applications of generative AI\n- Learn AI's application across various industries\n- Examine ethical considerations and responsible AI use\n- Develop skills in AI tools and technologies\n\n3. Module or Week-by-Week Breakdown\n\n- Module 1 (Introduction to AI): Course Duration: 3 hours\n- Topics Covered:\n- Introduction to AI\n- AI vs. Augmented Intelligence\n- Generative AI and its use cases\n- AI in daily life and various industries\n- Key Activities:\n- Practice Quiz: Introduction to AI\n- Graded Quiz: Introduction and Applications of AI\n- Lab: AI Assistant-User Conversations\n- Discussion: AI for Real-World Problems\n\n- Module 2 (AI Concepts, Terminology, and Application Domains): Course Duration: 2 hours\n- Topics Covered:\n- Cognitive Computing, Machine Learning, Deep Learning\n- Neural Networks\n- Generative AI and Language Models\n- AI in IoT, autonomous vehicles, speech recognition\n- Key Activities:\n- Practice Quiz: Fundamental Concepts of AI\n- Graded Quiz: AI Concepts, Terminology, and Application Domains\n- Activity: AI Integration in Everyday Life\n\n- Module 3 (Business and Career Transformation Through AI): Course Duration: 3 hours\n- Topics Covered:\n- AI agents, robotics, and automation\n- Generative AI in business and innovation\n- Retrieval-Augmented Generation (RAG)\n- AI adoption frameworks\n- Key Activities:\n- Practice Quiz: AI for Businesses\n- Graded Quiz: Business and Career Transformation Through AI\n- Lab: Using Generative AI for Your Work\n- Discussion: Supply and Demand for Generative AI-Literate Employees\n\n- Module 4 (Issues, Concerns, and Ethical Considerations): Course Duration: 3 hours\n- Topics Covered:\n- Ethical use of AI: fairness, transparency, and accountability\n- Challenges of generative AI, governance frameworks\n- Responsible AI practices\n- Key Activities:\n- Graded Quiz: Introduction to Artificial Intelligence (AI)\n- Final Project: Transforming Organizational Functions with Generative AI\n- Activity: Responsible Use of AI at Work\n\n4. Tools / Technologies Taught or Used\n- Generative AI Tools\n- Large Language Models\n- AI Integration with IoT, Cloud Computing\n\n5. Capstone, Assessments, or Projects\n- Final Project: Design an ethical, generative AI-driven solution to a real-world organizational challenge\n- Requirements: Applied knowledge of AI ethics\n- Submission type: Auto-graded\n\n6. Notable Features\n- Interactive labs\n- Real-world case studies\n- Shareable certificate upon completion"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "ai",
+          "AI"
+        ]
+      },
+      "YES": {
+        "non_empty": 55,
+        "unique_values": 55,
+        "sample_values": [
+          "Course Summary",
+          "Elements of AI is a free online course series created by the University of Helsinki and MinnaLearn to demystify artificial intelligence for the general public. It covers foundational AI concepts, practical exercises, and the societal impact of AI. The course is self-paced, available in multiple languages, and designed to be accessible without advanced math or programming skills for the introductory part.",
+          "This course provides an introductory understanding of AI, covering fundamental AI concepts, realistic capabilities and limits, project workflows, team collaboration, AI strategy in companies, and ethical considerations. It is designed for non-technical professionals and engineers interested in applying AI knowledge in business contexts."
+        ],
+        "has_urls": true,
+        "url_count": 1,
+        "url_samples": [
+          "AI"
+        ]
+      },
+      "Status: Completed": {
+        "non_empty": 13,
+        "unique_values": 13,
+        "sample_values": [
+          "Reviews",
+          "['Highly praised for being beginner-friendly and practical for real-world applications', 'Instructor Dr. Jules White is recognized for excellent teaching and high student satisfaction', 'Course content is well-structured with interactive videos and assignments']",
+          "total_reviews: 426, average_rating: 4.6, ratings_distribution: 5_stars: 71.12, 4_stars: 23.23, 3_stars: 2.81, 2_stars: 0.7, 1_star: 2.11"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "(put the make.com scenario link here for trouble shooting)": {
+        "non_empty": 14,
+        "unique_values": 7,
+        "sample_values": [
+          "User Ratings",
+          "4.8",
+          "4.98"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Unnamed: 14": {
+        "non_empty": 12,
+        "unique_values": 11,
+        "sample_values": [
+          "Number of People who took the course",
+          "Over 1 million learners from 170 countries",
+          "2119832"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Learning Platforms": {
+    "sheet_name": "Learning Platforms",
+    "rows": 14,
+    "columns": 65,
+    "empty_cells": "13",
+    "potential_urls": {
+      "Platform": [
+        "DeepLearning.AI",
+        "ai",
+        "Fast.ai",
+        "AI"
+      ],
+      "Website": [
+        "www.coursera.org/",
+        "www.edx.org/",
+        "www.khanacademy.org/",
+        "https://ocw.mit.edu/",
+        "www.linkedin.com/learning/",
+        "co",
+        "https://brilliant.org/",
+        "https://www.pluralsight.com/",
+        "https://www.khanacademy.org/",
+        "https://docs.microsoft.com/en-us/learn/",
+        "org",
+        "https://www.fast.ai/",
+        "www.fast.ai/",
+        "https://www.udacity.com/",
+        "www.deeplearning.ai/",
+        "www.udacity.com/",
+        "edu",
+        "https://www.aws.training/",
+        "https://www.futurelearn.com/",
+        "www.aws.training/",
+        "https://www.deeplearning.ai/",
+        "https://www.linkedin.com/learning/",
+        "https://www.edx.org/",
+        "www.pluralsight.com/",
+        "https://www.coursera.org/",
+        "com",
+        "ai",
+        "www.datacamp.com/",
+        "https://www.datacamp.com/",
+        "www.futurelearn.com/"
+      ],
+      "Course Topics Covered": [
+        "Azure, Dynamics 365, Power Platform, Microsoft 365, .NET, etc."
+      ],
+      "Thumbnail URL": [
+        "https://logo.clearbit.com/edx.org",
+        "https://logo.clearbit.com/linkedin.com/learning",
+        "https://logo.clearbit.com/datacamp.com",
+        "https://logo.clearbit.com/ocw.mit.edu",
+        "https://logo.clearbit.com/udacity.com",
+        "https://logo.clearbit.com/futurelearn.com",
+        "https://logo.clearbit.com/aws.amazon.com/training",
+        "https://logo.clearbit.com/khanacademy.org",
+        "https://logo.clearbit.com/coursera.org",
+        "https://logo.clearbit.com/learn.microsoft.com",
+        "com",
+        "https://logo.clearbit.com/pluralsight.com",
+        "https://logo.clearbit.com/brilliant.org",
+        "https://logo.clearbit.com/deeplearning.ai",
+        "https://logo.clearbit.com/fast.ai"
+      ]
+    },
+    "column_analysis": {
+      "Platform": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Coursera",
+          "edX",
+          "Udacity"
+        ],
+        "has_urls": true,
+        "url_count": 4,
+        "url_samples": [
+          "DeepLearning.AI",
+          "ai",
+          "Fast.ai"
+        ]
+      },
+      "Website": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "https://www.coursera.org/",
+          "https://www.edx.org/",
+          "https://www.udacity.com/"
+        ],
+        "has_urls": true,
+        "url_count": 30,
+        "url_samples": [
+          "www.coursera.org/",
+          "www.edx.org/",
+          "www.khanacademy.org/"
+        ]
+      },
+      "Ownership / Backing": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Independent, venture-backed",
+          "Founded by Harvard University and MIT",
+          "Private"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Pricing Model": {
+        "non_empty": 14,
+        "unique_values": 9,
+        "sample_values": [
+          "Freemium, Subscription-based, Individual course purchase",
+          "Freemium model, free access to courses, pay for certification",
+          "Freemium, Subscription-based"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Monthly/Annual Cost": {
+        "non_empty": 12,
+        "unique_values": 12,
+        "sample_values": [
+          "Coursera Plus subscription is $399/year",
+          "Varies per course, typically $50-$300 for certification",
+          "Free for some courses, $249/month for full access"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Course Topics Covered": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Data Science, Business, Computer Science, Health, Personal Development, Arts and Humanities, etc.",
+          "Science, arts, business, language, engineering, computer science, etc.",
+          "Data Science, Artificial Intelligence, Cloud Computing, Autonomous Systems, Programming and Development, Business, Career"
+        ],
+        "has_urls": true,
+        "url_count": 1,
+        "url_samples": [
+          "Azure, Dynamics 365, Power Platform, Microsoft 365, .NET, etc."
+        ]
+      },
+      "Best Known AI-Related Content": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Machine Learning by Stanford University",
+          "Artificial Intelligence (AI) by Columbia University",
+          "Artificial Intelligence Nanodegree"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Credentialing / Certification Offered": {
+        "non_empty": 14,
+        "unique_values": 9,
+        "sample_values": [
+          "Yes, Certificates, Specializations, Professional Certificates, MasterTrack Certificates, and Degrees",
+          "Yes, both individual course certificates and program certificates",
+          "Yes, Nanodegree"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Learning Format": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Self-paced, Instructor-led",
+          "Self-paced online courses",
+          "Self-paced online courses"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Quality of Content": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "High, courses from top universities and companies",
+          "High, courses from top universities and institutions",
+          "High, with real-world projects and interactive quizzes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Corporate Adoption": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "Used by many companies for employee upskilling",
+          "Used by many corporations for employee learning and development",
+          "Used by companies like IBM, Google, and Amazon for employee training"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Notable Partnerships": {
+        "non_empty": 11,
+        "unique_values": 11,
+        "sample_values": [
+          "Stanford, Duke, Google, IBM, University of Michigan",
+          "Harvard, MIT, Berkeley, Microsoft, IBM",
+          "Google, IBM, Amazon Web Services, Mercedes-Benz"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "User Sentiment": {
+        "non_empty": 14,
+        "unique_values": 9,
+        "sample_values": [
+          "Generally positive, praised for course variety and quality",
+          "Generally positive, praised for course variety and quality",
+          "Generally positive with appreciation for hands-on projects and industry partnerships"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Ideal For": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Individuals seeking professional development or degree programs online",
+          "Learners seeking high-quality courses from top universities",
+          "Professionals looking to upskill or change careers"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Mobile App Support": {
+        "non_empty": 14,
+        "unique_values": 8,
+        "sample_values": [
+          "Yes, for iOS and Android",
+          "Yes, available on iOS and Android",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Offline Access / LMS Integration": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "Offline access available, LMS integration not specified",
+          "Offline access available, LMS integration varies",
+          "Offline access available, No LMS integration"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Free Access Options": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "Audit most courses for free, financial aid available",
+          "Audit track allows free access to course content",
+          "Limited free courses available"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "AI Content Depth": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Deep, with courses from beginner to advanced levels",
+          "Comprehensive, from introductory to advanced AI topics",
+          "Deep, with multiple courses and Nanodegree programs"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "AI Tools/Hands-On": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Yes, many courses include hands-on projects",
+          "Courses often include hands-on projects and labs",
+          "Hands-on projects and interactive quizzes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Content Accuracy": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "High, as content is created by experts from top universities and companies",
+          "High, content created by experts from top universities",
+          "High, with content created in partnership with industry leaders"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Instructor Expertise": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "High, instructors are often leading experts in their field",
+          "High, instructors are industry professionals and university professors",
+          "High, with instructors from industry and academia"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Course Updates": {
+        "non_empty": 14,
+        "unique_values": 9,
+        "sample_values": [
+          "Regular updates for many courses",
+          "Regular updates to keep content current",
+          "Regular updates to keep content relevant"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Platform UI": {
+        "non_empty": 14,
+        "unique_values": 7,
+        "sample_values": [
+          "User-friendly and intuitive",
+          "User-friendly and intuitive",
+          "User-friendly and intuitive"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Navigation": {
+        "non_empty": 14,
+        "unique_values": 6,
+        "sample_values": [
+          "Easy to navigate",
+          "Easy to navigate, search and filter options available",
+          "Easy navigation with clear course categories"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Accessibility": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "High, with subtitles in multiple languages and mobile app support",
+          "Courses are accessible, with options for subtitles and transcripts",
+          "Accessible on multiple devices and platforms"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Language Support": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Courses available in multiple languages",
+          "Courses available in multiple languages",
+          "Primarily English, with some courses in other languages"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Interactivity": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Forums, quizzes, assignments, and peer reviews promote interaction",
+          "Interactive quizzes, assignments, and discussion forums",
+          "High, with interactive quizzes and projects"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Learning Paths": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Yes, through Specializations and Professional Certificates",
+          "Programs and MicroMasters offer structured learning paths",
+          "Defined paths called 'Nanodegrees'"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Assessment / Feedback": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Quizzes, peer-reviewed assignments, and auto-graded assignments",
+          "Quizzes, peer-reviewed assignments, and exams",
+          "Peer reviews and mentor feedback"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Peer Interaction": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Available through discussion forums",
+          "Discussion forums for peer interaction",
+          "Limited, mostly through forums"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Expert Access": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Limited, primarily through discussion forums",
+          "Limited, depends on the course",
+          "Access to mentors and instructors"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Customer Support": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "Email and FAQ support",
+          "Email and FAQ support",
+          "Available via email and chat"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Technical Support": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "Available through Help Center",
+          "Available through help center",
+          "Available via help center and community forums"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Free Trial": {
+        "non_empty": 12,
+        "unique_values": 11,
+        "sample_values": [
+          "7-day free trial for Specializations",
+          "No",
+          "7-day free trial available"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Value for Money": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "High, considering the quality and breadth of content",
+          "High, considering the quality of courses and institutions involved",
+          "High, given the quality of content and industry recognition"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Cert Accreditation": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Certificates from universities and companies",
+          "Certificates from top universities and institutions",
+          "Not accredited by an external body"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Industry Recognition": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "High, especially for courses from top universities and companies",
+          "High, recognized by many employers and institutions",
+          "High, with partnerships with industry leaders"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Production Quality": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "High, with professional video and audio",
+          "High, professional video and course materials",
+          "High, with professionally produced videos"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Device Compatibility": {
+        "non_empty": 14,
+        "unique_values": 13,
+        "sample_values": [
+          "High, compatible with desktop and mobile devices",
+          "Accessible on desktop and mobile devices",
+          "Compatible with desktop and mobile devices"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Community Engagement": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "Active, through discussion forums",
+          "Active community engagement through discussion forums",
+          "Active community forums"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Learning Tools": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Video lectures, readings, quizzes, assignments",
+          "Video lectures, quizzes, assignments, readings, discussion forums",
+          "Interactive quizzes, hands-on projects, mentor support"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Collaboration Tools": {
+        "non_empty": 13,
+        "unique_values": 11,
+        "sample_values": [
+          "Peer-reviewed assignments promote collaboration",
+          "Discussion forums for collaboration",
+          "Limited, mostly through forums"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Personalized Learning": {
+        "non_empty": 14,
+        "unique_values": 12,
+        "sample_values": [
+          "Yes, through course recommendations based on interest",
+          "Self-paced learning allows for personalized study schedule",
+          "Self-paced learning with personalized project feedback"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Progress Tracking": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Yes, through course dashboard",
+          "Dashboard for tracking course progress",
+          "Dashboard for tracking progress"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Certification Type": {
+        "non_empty": 10,
+        "unique_values": 9,
+        "sample_values": [
+          "Shareable on LinkedIn and resumes",
+          "Verified certificates, professional certificates, MicroMasters",
+          "Nanodegree"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Certificate Value": {
+        "non_empty": 13,
+        "unique_values": 11,
+        "sample_values": [
+          "High, especially for courses from top universities and companies",
+          "High, especially for certificates from top universities",
+          "High, recognized by many industry leaders"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Project-based Learning": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Yes, many courses include hands-on projects",
+          "Many courses include project-based learning",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Corporate Licensing": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Yes, through Coursera for Business",
+          "Available through edX For Business",
+          "Yes, through Udacity for Enterprise"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Career Path Support": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Yes, through Professional Certificates and career-focused content",
+          "Professional and MicroMasters programs for career advancement",
+          "Career services including resume support and LinkedIn profile review"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Hands-on Projects": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Yes, many courses include hands-on projects",
+          "Included in many courses",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Lab Environments": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Yes, in some courses",
+          "Included in some courses",
+          "Not typically provided"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Learning Analytics": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Available for individual progress tracking",
+          "Basic analytics on course progress",
+          "Basic analytics through dashboard"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Instructor Engagement": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Limited, primarily through discussion forums",
+          "Limited, primarily through course materials",
+          "Limited, mostly through project feedback"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Support Channels": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "Email, Help Center",
+          "Email and help center",
+          "Email, chat, community forums"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Forum Access": {
+        "non_empty": 14,
+        "unique_values": 7,
+        "sample_values": [
+          "Yes, for all enrolled learners",
+          "Available in most courses",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Content Variety": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Wide variety across numerous disciplines",
+          "Wide variety of topics and disciplines",
+          "Wide variety across tech and business fields"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Course Level Variety": {
+        "non_empty": 14,
+        "unique_values": 9,
+        "sample_values": [
+          "Courses available from beginner to advanced levels",
+          "Courses for all levels from introductory to advanced",
+          "Courses for beginners to advanced learners"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Partnership with Universities": {
+        "non_empty": 14,
+        "unique_values": 8,
+        "sample_values": [
+          "Strong, with many top universities globally",
+          "Partnerships with many top universities worldwide",
+          "Limited partnerships with universities"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Gamification Elements": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Quizzes and assignments provide a game-like element",
+          "Limited, primarily through quizzes and assignments",
+          "Badges for course completion"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Specialization Tracks": {
+        "non_empty": 14,
+        "unique_values": 10,
+        "sample_values": [
+          "Yes, in many disciplines",
+          "Available through MicroMasters and professional programs",
+          "Nanodegree programs"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Live Sessions": {
+        "non_empty": 14,
+        "unique_values": 6,
+        "sample_values": [
+          "Limited, most content is pre-recorded",
+          "Limited, most content is pre-recorded",
+          "Not typically provided"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Microcredentials": {
+        "non_empty": 14,
+        "unique_values": 8,
+        "sample_values": [
+          "Yes, through Professional Certificates and MasterTrack Certificates",
+          "MicroMasters and professional certificates",
+          "Nanodegree"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Known Weaknesses": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "Limited instructor access, no live sessions",
+          "Limited instructor interaction, no free trial",
+          "High cost, limited interaction with peers and instructors"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Overall Score": {
+        "non_empty": 14,
+        "unique_values": 11,
+        "sample_values": [
+          "High, due to quality and breadth of content, and strong partnerships",
+          "High, for quality of content and variety of courses",
+          "4.5/5"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Thumbnail URL": {
+        "non_empty": 14,
+        "unique_values": 14,
+        "sample_values": [
+          "https://logo.clearbit.com/coursera.org",
+          "https://logo.clearbit.com/edx.org",
+          "https://logo.clearbit.com/udacity.com"
+        ],
+        "has_urls": true,
+        "url_count": 15,
+        "url_samples": [
+          "https://logo.clearbit.com/edx.org",
+          "https://logo.clearbit.com/linkedin.com/learning",
+          "https://logo.clearbit.com/datacamp.com"
+        ]
+      }
+    },
+    "issues": []
+  },
+  "GPT_Tool_Comparison_Matrix": {
+    "sheet_name": "GPT_Tool_Comparison_Matrix",
+    "rows": 6,
+    "columns": 15,
+    "empty_cells": "0",
+    "potential_urls": {
+      "Search / Real-Time Web Access": [
+        "com",
+        "Real-time X.com data feed"
+      ],
+      "Direct Link or Access URL": [
+        "https://claude.ai",
+        "https://x.ai",
+        "ai",
+        "com",
+        "https://chat.openai.com",
+        "https://www.perplexity.ai",
+        "www.perplexity.ai",
+        "https://gemini.google.com"
+      ]
+    },
+    "column_analysis": {
+      "Tool Name": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Claude Sonnet",
+          "Claude Opus",
+          "ChatGPT"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Model Version / Tier": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Sonnet (Claude 3)",
+          "Opus (Claude 3 flagship)",
+          "GPT-4o (2024)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Provider (Company)": {
+        "non_empty": 6,
+        "unique_values": 5,
+        "sample_values": [
+          "Anthropic",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Core Strengths (Business-Relevant)": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Strong reasoning, long context, safe for enterprise use, excellent summarization and drafting",
+          "Best-in-class reasoning, enterprise alignment, deep document understanding",
+          "Strong generalist, top-tier reasoning, broad ecosystem integration"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Known Limitations or Weaknesses": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Slightly slower than GPT-4o, no full internet search",
+          "Expensive for API use, no real-time web search",
+          "Memory may be inconsistent across chats, image understanding weaker than Claude"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Best Use Cases in Corporate Context": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Document drafting, meeting summaries, internal research, long-context Q&A",
+          "Complex research, policy drafting, financial modeling with context",
+          "Email drafting, meeting notes, spreadsheet automation, research"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Multimodal Capabilities": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Text, code, image (limited charts)",
+          "Text, image (charts and diagrams supported)",
+          "Text, image, charts, code, voice"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "File Upload / Retrieval Capabilities": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Yes (via Claude web UI and API)",
+          "Yes",
+          "Yes (file upload, analysis, browsing via Plus)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Search / Real-Time Web Access": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "No real-time search; contextual search possible via retrieval",
+          "No",
+          "Yes (via Bing in Plus tier)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "Real-time X.com data feed"
+        ]
+      },
+      "Integration & API Access": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "API, Slack, browser extension",
+          "Robust API, integrated in Notion, Slack, etc.",
+          "Extensive API, plugins, Microsoft Copilot integration"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Memory / Context Handling": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Long context window (200K tokens), no persistent memory yet",
+          "200K token context; top-tier for memory in-session",
+          "Persistent memory in Pro, 128K token context window"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "User Interface Experience": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Clean and intuitive, business-friendly",
+          "Same UI as Sonnet, clean and simple",
+          "Very polished, ideal for business users"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Cost / Pricing Model": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Free and paid tiers (Claude Pro ~$20/mo)",
+          "Enterprise API pricing",
+          "Free and GPT-4o Pro ($20/mo), enterprise available"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Unique Differentiators": {
+        "non_empty": 6,
+        "unique_values": 6,
+        "sample_values": [
+          "Emphasizes safety and alignment; handles large document sets exceptionally well",
+          "Top-tier AI reasoning and document fidelity in enterprise safety-first design",
+          "Broadest ecosystem, live browsing, tool integrations (code interpreter)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Direct Link or Access URL": {
+        "non_empty": 6,
+        "unique_values": 5,
+        "sample_values": [
+          "https://claude.ai",
+          "https://claude.ai",
+          "https://chat.openai.com"
+        ],
+        "has_urls": true,
+        "url_count": 8,
+        "url_samples": [
+          "https://claude.ai",
+          "https://x.ai",
+          "ai"
+        ]
+      }
+    },
+    "issues": []
+  },
+  "GPT Features Details": {
+    "sheet_name": "GPT Features Details",
+    "rows": 29,
+    "columns": 9,
+    "empty_cells": "0",
+    "potential_urls": {
+      "User Feedback / Usefulness": [
+        "Saves time with native integration(gemini.google.com)",
+        "com",
+        "ai",
+        "Reviewed as powerful productivity boost(theverge.com, Tom's Guide)",
+        "Strong for accuracy, citation traceability(perplexity.ai, Guru)"
+      ],
+      "Direct Links to Documentation": [
+        "Google updates page(gemini.google.com)",
+        "Verge & Economic Times(theverge.com, economictimes.indiatimes.com)",
+        "com",
+        "ai",
+        "Documentation pages(perplexity.ai, Guru)"
+      ]
+    },
+    "column_analysis": {
+      " ": {
+        "non_empty": 29,
+        "unique_values": 9,
+        "sample_values": [
+          "Claude Sonnet",
+          "Claude Sonnet",
+          "Claude Sonnet"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Feature Name": {
+        "non_empty": 29,
+        "unique_values": 27,
+        "sample_values": [
+          "Artifacts / Analytics Tool",
+          "File Upload & Document Q&A",
+          "Hybrid Reasoning Modes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Feature Description": {
+        "non_empty": 29,
+        "unique_values": 29,
+        "sample_values": [
+          "Real\u2011time code execution, interactive visualizations (SVG, React), artifacts like animations",
+          "Upload PDFs / images / documents and chat about contents",
+          "\u201cStandard\u201d fast vs. \u201cextended thinking\u201d modes for deeper reasoning"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Primary Use Cases": {
+        "non_empty": 29,
+        "unique_values": 29,
+        "sample_values": [
+          "Data analysis, coding, dashboards",
+          "Doc summarization, knowledge work",
+          "Complex planning, cautious workflows"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Ease of Use": {
+        "non_empty": 29,
+        "unique_values": 4,
+        "sample_values": [
+          "Intermediate",
+          "Beginner\u2013Intermediate",
+          "Intermediate"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "User Feedback / Usefulness": {
+        "non_empty": 29,
+        "unique_values": 29,
+        "sample_values": [
+          "Praised for interactive outputs(ResultFirst, Analytics Vidhya)",
+          "Strong for large\u2011doc QA(Anthropic, Google Cloud)",
+          "Well\u2011received for accuracy and depth(Google Cloud, Amazon Web Services, Inc.)"
+        ],
+        "has_urls": true,
+        "url_count": 5,
+        "url_samples": [
+          "Saves time with native integration(gemini.google.com)",
+          "com",
+          "ai"
+        ]
+      },
+      "Availability Tier": {
+        "non_empty": 29,
+        "unique_values": 23,
+        "sample_values": [
+          "Pro, Enterprise, API",
+          "Free (Sonnet 4), Pro, Enterprise, API",
+          "Free, Pro, Enterprise, API"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Unique Differentiator Notes": {
+        "non_empty": 29,
+        "unique_values": 29,
+        "sample_values": [
+          "Dynamic interactive outputs including visual artifacts",
+          "Large context windows up to 200k tokens; low hallucination",
+          "Switchable reasoning mode within same model"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Direct Links to Documentation": {
+        "non_empty": 29,
+        "unique_values": 28,
+        "sample_values": [
+          "Anthropic blog, AWS blog(Analytics Vidhya, Amazon Web Services, Inc.)",
+          "Anthropic docs(Anthropic, Anthropic)",
+          "Anthropic blog & system card(Google Cloud, Anthropic)"
+        ],
+        "has_urls": true,
+        "url_count": 5,
+        "url_samples": [
+          "Google updates page(gemini.google.com)",
+          "Verge & Economic Times(theverge.com, economictimes.indiatimes.com)",
+          "com"
+        ]
+      }
+    },
+    "issues": []
+  },
+  "GPT Model Comparison": {
+    "sheet_name": "GPT Model Comparison",
+    "rows": 15,
+    "columns": 9,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Unnamed: 0": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "Developer",
+          "Release Date",
+          "Architecture"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "GPT-3.5": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "OpenAI",
+          "2025-03-23 00:00:00",
+          "Transformer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "GPT-4": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "OpenAI",
+          "2025-03-23 00:00:00",
+          "Transformer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "GPT-4 Turbo": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "OpenAI",
+          "2025-11-23 00:00:00",
+          "Optimized Transformer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "GPT-4o": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "OpenAI",
+          "2025-05-24 00:00:00",
+          "Omnimodel"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Claude 3 Opus": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "Anthropic",
+          "2025-03-24 00:00:00",
+          "Constitutional AI"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Gemini 1.5 Pro": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "Google DeepMind",
+          "2025-02-24 00:00:00",
+          "Mixture of Experts"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Mistral 7B": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "Mistral AI",
+          "2025-10-23 00:00:00",
+          "Dense Transformer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "LLaMA 3 70B": {
+        "non_empty": 15,
+        "unique_values": 15,
+        "sample_values": [
+          "Meta AI",
+          "2025-04-24 00:00:00",
+          "Decoder-only Transformer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "GPT Plans and Pricing": {
+    "sheet_name": "GPT Plans and Pricing",
+    "rows": 20,
+    "columns": 13,
+    "empty_cells": "11",
+    "potential_urls": {
+      "Usage Limits": [
+        "com",
+        "Limited quota (e.g. ~25 calls/day, shorter context window) (tomsguide.com)",
+        "ai",
+        "Token\u2011based model billing: input/output/citation/search (docs.perplexity.ai)"
+      ],
+      "Documentation Link": [
+        "https://openai.com/chatgpt/pricing",
+        "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+        "https://docs.perplexity.ai/getting-started/pricing",
+        "https://docs.x.ai/docs/models?cluster=us-east-1#detailed-pricing-for-all-grok-models",
+        "www.perplexity.ai/enterprise/pricing",
+        "https://gemini.google/subscriptions",
+        "com",
+        "https://www.anthropic.com/pricing",
+        "ai",
+        "www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+        "https://www.perplexity.ai/enterprise/pricing",
+        "www.anthropic.com/pricing",
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ]
+    },
+    "column_analysis": {
+      "GPT Tool": {
+        "non_empty": 20,
+        "unique_values": 5,
+        "sample_values": [
+          "Claude (Anthropic)",
+          "Claude (Anthropic)",
+          "Claude (Anthropic)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Plan Name": {
+        "non_empty": 20,
+        "unique_values": 14,
+        "sample_values": [
+          "Free",
+          "Pro",
+          "Max (Enterprise)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Monthly\u202f/\u202fAnnual Price": {
+        "non_empty": 20,
+        "unique_values": 16,
+        "sample_values": [
+          "0",
+          "~$17\u202fmo (annual $200) or $20\u202fmo monthly",
+          "$100\u202fmo plan; $200\u202fmo plan"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Included Model(s)": {
+        "non_empty": 20,
+        "unique_values": 19,
+        "sample_values": [
+          "Sonnet 4",
+          "Sonnet & Opus 4",
+          "Sonnet & Opus 4"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Usage Limits": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "Low limits, basic weekly rate\u2011limits via Claude Code",
+          "Moderate API quotas; Sonnet Code ~40\u201380\u202fh/week",
+          "Sonnet ~140\u2013280\u202fh/week (100\u202f plan) or 240\u2013480\u202fh/week (200\u202fplan) (TechCrunch)"
+        ],
+        "has_urls": true,
+        "url_count": 4,
+        "url_samples": [
+          "com",
+          "Limited quota (e.g. ~25 calls/day, shorter context window) (tomsguide.com)",
+          "ai"
+        ]
+      },
+      "File Upload / Modalities": {
+        "non_empty": 18,
+        "unique_values": 18,
+        "sample_values": [
+          "File upload Q&A (Sonnet only)",
+          "Full file & code upload",
+          "Full upload across Sonnet & Opus"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Advanced Features Included": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "File chat, memory limited",
+          "Hybrid reasoning, Claude Code access",
+          "Higher compute mode, agentic workflows"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "API Access Included?": {
+        "non_empty": 20,
+        "unique_values": 6,
+        "sample_values": [
+          "API via API plan only",
+          "Yes",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Team/Workspace Collaboration Support": {
+        "non_empty": 12,
+        "unique_values": 12,
+        "sample_values": [
+          "Team plan upgrade needed",
+          "Seat-based via Enterprise plan",
+          "No"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Commercial Use Allowed?": {
+        "non_empty": 20,
+        "unique_values": 1,
+        "sample_values": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Enterprise\u2011Only Capabilities": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Higher rate limits, team seats, admin controls",
+          "Extended rate\u2011limits, team administration",
+          "Admin controls, compliance features, SSO"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Upgrade Path / Notes": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "Free users can upgrade to Pro or Enterprise",
+          "Upgrade path: Pro \u2192 Max (called \u201cMax\u201d) \u2192 Enterprise",
+          "Contact Sales for Enterprise tier"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Documentation Link": {
+        "non_empty": 20,
+        "unique_values": 8,
+        "sample_values": [
+          "https://www.anthropic.com/pricing",
+          "https://www.anthropic.com/pricing",
+          "https://www.anthropic.com/pricing"
+        ],
+        "has_urls": true,
+        "url_count": 13,
+        "url_samples": [
+          "https://openai.com/chatgpt/pricing",
+          "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+          "https://docs.perplexity.ai/getting-started/pricing"
+        ]
+      }
+    },
+    "issues": []
+  },
+  "GPT Mobile Comparison": {
+    "sheet_name": "GPT Mobile Comparison",
+    "rows": 5,
+    "columns": 21,
+    "empty_cells": "1",
+    "potential_urls": {
+      "Image / Photo Upload": [
+        "com",
+        "Available (image upload, generation, editing) (9to5Google, sammobile.com)"
+      ],
+      "Document Upload / File Chat": [
+        "com",
+        "Limited (Assistant camera vision & enterprise file search in Pro) (datacamp.com, Wikipedia)"
+      ],
+      "Workflow / Push Notification Features": [
+        "com",
+        "Scheduled Actions for automated recurring tasks (Pro/Ultra subscribers) (blog.google, theverge.com)"
+      ],
+      "Key Strengths": [
+        "com"
+      ],
+      "Known Weaknesses / Complaints": [
+        "com",
+        "No video; lacks third-party plugins; voice limits for free tier (Anthropic Help Center, AiNews.com)"
+      ],
+      "Last Major Update Date": [
+        "com",
+        "July\u202f29,\u202f2025 (Grok 4 release) (9to5Google, sammobile.com)"
+      ]
+    },
+    "column_analysis": {
+      "GPT Tool / App Name": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Claude (Anthropic)",
+          "ChatGPT (OpenAI, GPT\u20114o)",
+          "Gemini (Google)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Platform Availability (iOS, Android, iPadOS)": {
+        "non_empty": 5,
+        "unique_values": 2,
+        "sample_values": [
+          "iOS, Android, iPadOS",
+          "iOS, Android, iPadOS",
+          "iOS, Android, iPadOS"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Voice Input Support": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Available (beta in English; push-to-talk, on\u2011the\u2011fly switch) (OpenAI Help Center, Anthropic Help Center)",
+          "Available (advanced voice mode launched spring\u202f2025) (OpenAI Help Center, OpenAI Community)",
+          "Available (\u201cGemini Live\u201d with interruptible voice) (The Sun, Tom's Guide)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Audio Upload": {
+        "non_empty": 5,
+        "unique_values": 2,
+        "sample_values": [
+          "Limited (via file upload context in voice) (Anthropic Help Center, Analytics India Magazine)",
+          "Not supported",
+          "Not supported"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Video Upload or Streaming Support": {
+        "non_empty": 5,
+        "unique_values": 3,
+        "sample_values": [
+          "Not supported",
+          "Rolling out video and screen sharing in voice mode (limits apply) (OpenAI Help Center)",
+          "Not supported"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Image / Photo Upload": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Available (camera, photo, screenshot, OCR) (Anthropic Help Center, Anthropic)",
+          "Available (upload & generation via GPT\u20114o vision) (OpenAI Help Center, Wikipedia)",
+          "Available (camera/photo visual input & editing) (9to5Google)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "Available (image upload, generation, editing) (9to5Google, sammobile.com)"
+        ]
+      },
+      "Document Upload / File Chat": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Available (PDFs, multi-file docs, workspace integration) (Anthropic, VentureBeat)",
+          "Available (PDFs, file uploads, code interpreter)",
+          "Available (PDF/spreadsheets on Android Pro; Gmail/Drive summarization) (9to5Google, Google Help)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "Limited (Assistant camera vision & enterprise file search in Pro) (datacamp.com, Wikipedia)"
+        ]
+      },
+      "Streaming Output vs Turn\u2011Based Output": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Turn\u2011Based (text)",
+          "Streaming for voice; turn\u2011based for text",
+          "Voice\u2011Live mode (streaming\u2011like) + text turn\u2011based"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Memory / Cross\u2011Device Sync": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Available (chat history sync)",
+          "Available (history, memory sync)",
+          "Available (Google Account sync)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "In\u2011App Custom GPTs / Agents or Plugins": {
+        "non_empty": 5,
+        "unique_values": 4,
+        "sample_values": [
+          "Not supported",
+          "Available (custom GPTs & plugins)",
+          "Extensions (integrated with Gmail/Docs/Maps)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Multimodal Capabilities (text, image, vision, speech)": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Text + image + speech (vision + voice mode)",
+          "Full multimodal: text, image, vision, voice, emerging video",
+          "Text + image + voice"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Offline Use Support": {
+        "non_empty": 5,
+        "unique_values": 1,
+        "sample_values": [
+          "Not supported",
+          "Not supported",
+          "Not supported"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Workflow / Push Notification Features": {
+        "non_empty": 4,
+        "unique_values": 4,
+        "sample_values": [
+          "Limited (no scheduling/agents)",
+          "Limited (no built-in scheduling)",
+          "Scheduled Actions for automated recurring tasks (Pro/Ultra subscribers) (blog.google, theverge.com)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "Scheduled Actions for automated recurring tasks (Pro/Ultra subscribers) (blog.google, theverge.com)"
+        ]
+      },
+      "App Store Rating (iOS)": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "~4.5\u2605",
+          "~4.7\u2605",
+          "~4.6\u2605"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Play Store Rating (Android)": {
+        "non_empty": 5,
+        "unique_values": 3,
+        "sample_values": [
+          "~4.2\u2605",
+          "~4.5\u2605",
+          "~4.4\u2605"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Key Strengths": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Excellent document and image reasoning; robust workspace voice mode integration (VentureBeat, AiNews.com)",
+          "Full multimodal support; plugin ecosystem; cohesive and polished UI (OpenAI Help Center, Wikipedia)",
+          "Strong integration with Google ecosystem; proactive task automations; voice-first Live UI (Tom's Guide, blog.google)"
+        ],
+        "has_urls": true,
+        "url_count": 1,
+        "url_samples": [
+          "com"
+        ]
+      },
+      "Known Weaknesses / Complaints": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "No video; lacks third-party plugins; voice limits for free tier (Anthropic Help Center, AiNews.com)",
+          "Advanced video voice still limited; EU rollout slower; reliant on cloud latency complaints (OpenAI Help Center, Reddit)",
+          "Some basic voice tasks (alarms, music) still missing; feature rollout uneven across OS (Reddit)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "No video; lacks third-party plugins; voice limits for free tier (Anthropic Help Center, AiNews.com)"
+        ]
+      },
+      "Unique Differentiator": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Deep voice\u2011workspace integration for enterprise users",
+          "All\u2011in\u2011one multimodal mobile app with plugins",
+          "Scheduled Actions + Workspace integration"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Last Major Update Date": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "May 2025 via voice rollout & doc enhancements (Anthropic, VentureBeat)",
+          "March\u202f25,\u202f2025 (GPT\u20114o image/video update) (OpenAI Help Center, OpenAI Community)",
+          "June\u2013July 2025 (Scheduled Actions rollout) (blog.google, Tom's Guide)"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "July\u202f29,\u202f2025 (Grok 4 release) (9to5Google, sammobile.com)"
+        ]
+      },
+      "Direct Link to App Store / Play Store Listing": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Claude on App Store / Play Store",
+          "ChatGPT on App Store / Play Store",
+          "Gemini on App Store / Play Store"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Best For": {
+        "non_empty": 5,
+        "unique_values": 5,
+        "sample_values": [
+          "Voice\u2011Based Use, Enterprise\u2011Friendly",
+          "Most Feature\u2011Complete on Mobile, Visual Uploads, UI/UX Design",
+          "Voice\u2011Based Use, UI/UX Design, Productivity\u2011Focused"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Top AI Tools": {
+    "sheet_name": "Top AI Tools",
+    "rows": 32,
+    "columns": 18,
+    "empty_cells": "0",
+    "potential_urls": {
+      "Tool Name": [
+        "ai",
+        "Fireflies.ai",
+        "Copy.ai"
+      ],
+      "Website URL": [
+        "https://www.lavender.ai",
+        "https://www.bardeen.ai",
+        "https://www.thoughtspot.com",
+        "www.usemotion.com/projects",
+        "https://trello.com",
+        "www.copy.ai",
+        "www.canva.com",
+        "www.ocoya.com",
+        "www.lavender.ai",
+        "https://www.canva.com",
+        "https://tome.app",
+        "www.thoughtspot.com",
+        "www.notion.so/product/ai",
+        "https://www.make.com",
+        "https://runwayml.com",
+        "https://www.ocoya.com",
+        "www.lumen5.com",
+        "https://pictory.ai",
+        "co",
+        "www.polymersearch.com",
+        "https://www.lumen5.com",
+        "https://x.ai",
+        "https://chat.openai.com",
+        "www.automationanywhere.com",
+        "www.usemotion.com",
+        "www.make.com",
+        "https://powerautomate.microsoft.com",
+        "https://www.fireflies.ai",
+        "https://claude.ai",
+        "https://www.automationanywhere.com",
+        "https://www.uipath.com",
+        "https://www.monkeylearn.com",
+        "www.jasper.ai",
+        "https://www.usemotion.com/projects",
+        "https://www.copy.ai",
+        "https://www.usemotion.com",
+        "https://www.perplexity.ai",
+        "https://zapier.com",
+        "www.bardeen.ai",
+        "www.guidde.com",
+        "https://gemini.google.com",
+        "www.fireflies.ai",
+        "https://scribehow.com",
+        "https://www.jasper.ai",
+        "www.monkeylearn.com",
+        "www.uipath.com",
+        "com",
+        "ai",
+        "www.descript.com",
+        "https://www.guidde.com",
+        "https://www.polymersearch.com",
+        "https://clickup.com/ai",
+        "www.perplexity.ai",
+        "https://www.notion.so/product/ai",
+        "https://www.descript.com"
+      ]
+    },
+    "column_analysis": {
+      "Tool Name": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "ChatGPT (GPT4o)",
+          "Claude (Sonnet/Opus)",
+          "Perplexity AI"
+        ],
+        "has_urls": true,
+        "url_count": 3,
+        "url_samples": [
+          "ai",
+          "Fireflies.ai",
+          "Copy.ai"
+        ]
+      },
+      "Tool Category": {
+        "non_empty": 32,
+        "unique_values": 10,
+        "sample_values": [
+          "Conversational AI",
+          "Conversational AI",
+          "Conversational AI"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Overview Summary": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "Versatile AI chatbot developed by OpenAI for individual and business use, enabling natural language conversations and task automation.",
+          "AI assistant by Anthropic known for safe, long-context conversations with a polite tone and research-friendly design.",
+          "AI-powered search and Q&A assistant that blends conversational AI with real-time web search and document support."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Primary Capabilities": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "Natural language conversations; File uploads; Code interpreter; Custom GPTs; Web browsing (Pro)",
+          "200K token context; PDF/doc ingestion; Multimodal support; Workspace features",
+          "Web search integration; File/document Q&A; Citation-based answers; Pro search assistant"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Key Use Cases": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "Internal helpdesk support; Meeting summarization; Drafting documents and emails",
+          "Deep document Q&A; Internal policy review; Training material refinement",
+          "Market research; Competitive analysis; Literature synthesis"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Pros": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "High performance with GPT-4o; Custom GPT creation; Seamless multimodal support",
+          "Excellent long-context reasoning; Polite dialogue; Slack integration",
+          "Cites sources with every answer; Real-time search; No account required to use"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Cons or Limitations": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "GPT-4 access requires Pro plan; File size limitations; Web browsing not available on Free plan",
+          "No image generation; Limited enterprise features in Free tier; UI is basic",
+          "Limited deep memory; Shorter chat threads; Evolving API features"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Subscription Tiers & Pricing": {
+        "non_empty": 32,
+        "unique_values": 26,
+        "sample_values": [
+          "Free / Plus",
+          "Free / Pro",
+          "Free / Pro"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Plan Name": {
+        "non_empty": 32,
+        "unique_values": 26,
+        "sample_values": [
+          "Free / Plus",
+          "Free / Pro",
+          "Free / Pro"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Monthly Price": {
+        "non_empty": 32,
+        "unique_values": 25,
+        "sample_values": [
+          "$0 / $20",
+          "$0 / $20",
+          "$0 / $20"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Annual Price": {
+        "non_empty": 32,
+        "unique_values": 26,
+        "sample_values": [
+          "Not specified",
+          "Not specified",
+          "200"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Billing Notes": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "Monthly only; no long-term discount",
+          "Monthly; no yearly discount",
+          "Monthly or annually; 17% discount for annual"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Free Trial Availability": {
+        "non_empty": 32,
+        "unique_values": 10,
+        "sample_values": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Billing Structure": {
+        "non_empty": 32,
+        "unique_values": 6,
+        "sample_values": [
+          "Monthly",
+          "Monthly",
+          "Monthly & Annual"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Customer Review Summary": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "Highly praised for flexibility, intelligence, and plugin support; some critiques for cost and reliability during peak use.",
+          "Strong reviews for accuracy and memory; some limitations noted for visual use cases.",
+          "Praised for accurate, source-backed responses; ideal for research but less suited to complex task workflows."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Best For / Ideal Users": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "General knowledge workers; Content creators; Analysts",
+          "Policy analysts; Researchers; Legal or compliance users",
+          "Knowledge workers; Analysts; Researchers"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Website URL": {
+        "non_empty": 32,
+        "unique_values": 32,
+        "sample_values": [
+          "https://chat.openai.com",
+          "https://claude.ai",
+          "https://www.perplexity.ai"
+        ],
+        "has_urls": true,
+        "url_count": 55,
+        "url_samples": [
+          "https://www.lavender.ai",
+          "https://www.bardeen.ai",
+          "https://www.thoughtspot.com"
+        ]
+      },
+      "Last Verified": {
+        "non_empty": 32,
+        "unique_values": 1,
+        "sample_values": [
+          "2025-07-01",
+          "2025-07-01",
+          "2025-07-01"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "AI Glossary": {
+    "sheet_name": "AI Glossary",
+    "rows": 79,
+    "columns": 2,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Term": {
+        "non_empty": 79,
+        "unique_values": 79,
+        "sample_values": [
+          "Accuracy",
+          "Activation Function",
+          "Adversarial Example"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Definition": {
+        "non_empty": 79,
+        "unique_values": 79,
+        "sample_values": [
+          "The proportion of correct predictions made by a machine learning model, used to evaluate its performance in tasks such as classification or forecasting.",
+          "A function in neural networks that determines whether a node should be activated, enabling the model to capture complex, nonlinear relationships in data.",
+          "An intentionally modified input designed to mislead an AI system into producing incorrect results, often used to test model robustness."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "AI Browser Extensions": {
+    "sheet_name": "AI Browser Extensions",
+    "rows": 19,
+    "columns": 27,
+    "empty_cells": "0",
+    "potential_urls": {
+      "name": [
+        "ai",
+        "Otter.ai"
+      ],
+      "url": [
+        "https://chrome.google.com/webstore/detail/otterai/abcdefghijklmno",
+        "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/",
+        "https://chrome.google.com/webstore/detail/momentum/laookkfknpbbblfpciffpaejjkokdgca",
+        "https://chrome.google.com/webstore/detail/text-blaze-ai/gkcfhbncddjplkbbkplkplkplkplkplk",
+        "https://chrome.google.com/webstore/detail/ai-summary/abcdefghijklmno",
+        "https://chrome.google.com/webstore/detail/chatgpt-writer/gfdkimpbcpahaombhbimeihdjnejgicl",
+        "org",
+        "https://chrome.google.com/webstore/detail/maxai/mefplhcckpkhpldnjjfljljjljjljjlj",
+        "https://chrome.google.com/webstore/detail/tldr-this/abcdefghijklmno",
+        "https://chrome.google.com/webstore/detail/scribe-ai/abcdefghijklmno",
+        "https://chrome.google.com/webstore/detail/compose-ai/abcdefghijklmno",
+        "https://chrome.google.com/webstore/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk",
+        "https://microsoftedge.microsoft.com/addons/detail/perplexity-ask-anything/abcdef123456",
+        "https://chrome.google.com/webstore/detail/todoist-for-chrome/jldhpllghnbhlbpcmnajkpdmadaolakh",
+        "https://chrome.google.com/webstore/detail/immersive-translate/xyz123abc456",
+        "https://microsoftedge.microsoft.com/addons/detail/microsoft-edge-copilot/xyz123456789",
+        "https://chrome.google.com/webstore/detail/bardeen-ai/abcdefghijklmno",
+        "com",
+        "https://microsoftedge.microsoft.com/addons/detail/monica-ai-assistant/ghijkl789012",
+        "https://chrome.google.com/webstore/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc",
+        "https://chrome.google.com/webstore/detail/grammarly-for-chrome/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+      ],
+      "vendor": [
+        "ai",
+        "Otter.ai"
+      ],
+      "privacy_policy_url": [
+        "https://immersivelabs.com/privacy",
+        "https://chatgptwriter.com/privacy",
+        "https://todoist.com/privacy",
+        "https://perplexity.ai/privacy",
+        "https://bardeen.ai/privacy",
+        "www.notion.so/privacy",
+        "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/privacy/",
+        "www.grammarly.com/privacy-policy",
+        "https://tldrthis.com/privacy",
+        "https://scribe.ai/privacy",
+        "https://monica.ai/privacy",
+        "org",
+        "https://evernote.com/privacy",
+        "https://maxai.me/privacy",
+        "https://otter.ai/privacy",
+        "https://www.grammarly.com/privacy-policy",
+        "https://momentumdash.com/privacy",
+        "https://www.notion.so/privacy",
+        "https://compose.ai/privacy",
+        "com",
+        "ai",
+        "https://privacy.microsoft.com/en-us/privacystatement",
+        "https://aitoolsinc.com/privacy",
+        "https://blaze.today/privacy/"
+      ],
+      "verdict": [
+        "ai",
+        "Otter.ai is a leading AI transcription tool that enhances productivity for corporate professionals."
+      ]
+    },
+    "column_analysis": {
+      "name": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "AI Anywhere for ChatGPT",
+          "AI Summary",
+          "Bardeen AI"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "ai",
+          "Otter.ai"
+        ]
+      },
+      "url": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/",
+          "https://chrome.google.com/webstore/detail/ai-summary/abcdefghijklmno",
+          "https://chrome.google.com/webstore/detail/bardeen-ai/abcdefghijklmno"
+        ],
+        "has_urls": true,
+        "url_count": 21,
+        "url_samples": [
+          "https://chrome.google.com/webstore/detail/otterai/abcdefghijklmno",
+          "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/",
+          "https://chrome.google.com/webstore/detail/momentum/laookkfknpbbblfpciffpaejjkokdgca"
+        ]
+      },
+      "vendor": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Independent Developer",
+          "AI Tools Inc.",
+          "Bardeen Labs"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "ai",
+          "Otter.ai"
+        ]
+      },
+      "description_short": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Provides quick access to multiple popular AI tools like ChatGPT, Claude, Gemini, and GitHub Copilot directly from Firefox.",
+          "AI-powered summarization extension that condenses web pages and documents into key points.",
+          "AI automation extension that connects web apps and automates workflows to save time and reduce manual tasks."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "category": {
+        "non_empty": 19,
+        "unique_values": 6,
+        "sample_values": [
+          "Productivity",
+          "Summarizer",
+          "Automation"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "pricing": {
+        "non_empty": 19,
+        "unique_values": 14,
+        "sample_values": [
+          "Free + Donations",
+          "Free",
+          "Free + Pro $10/mo"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "pricing_tiers": {
+        "non_empty": 19,
+        "unique_values": 15,
+        "sample_values": [
+          "Free",
+          "Free",
+          "Free with limited automation runs, Pro with unlimited runs and advanced features"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "free_tier": {
+        "non_empty": 19,
+        "unique_values": 1,
+        "sample_values": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "browsers_supported": {
+        "non_empty": 19,
+        "unique_values": 8,
+        "sample_values": [
+          "Firefox | Chrome | Edge",
+          "Chrome",
+          "Chrome, Edge"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "chrome_supported": {
+        "non_empty": 19,
+        "unique_values": 2,
+        "sample_values": [
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "edge_supported": {
+        "non_empty": 19,
+        "unique_values": 2,
+        "sample_values": [
+          "Yes",
+          "No",
+          "Yes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "firefox_supported": {
+        "non_empty": 19,
+        "unique_values": 2,
+        "sample_values": [
+          "Yes",
+          "No",
+          "No"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "install_count_estimate": {
+        "non_empty": 19,
+        "unique_values": 15,
+        "sample_values": [
+          "20,000+",
+          "50,000+",
+          "200,000+"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "rating": {
+        "non_empty": 19,
+        "unique_values": 6,
+        "sample_values": [
+          "4.7/5",
+          "4.3/5",
+          "4.6/5"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "reviews_count": {
+        "non_empty": 19,
+        "unique_values": 17,
+        "sample_values": [
+          "300",
+          "300",
+          "900"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "key_features": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Access multiple AI providers from one extension | Customizable context menu for summarization, explanation, translation | Keyboard shortcuts for quick AI tool switching | No ads, privacy-focused",
+          "One-click summarization, Highlight key points, Supports multiple languages",
+          "Workflow automation, Integration with popular web apps, No-code automation builder, AI-powered task suggestions"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "ai_capabilities": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Text summarization | Text explanation | Translation | AI chat interaction",
+          "Text summarization",
+          "AI task automation, Workflow optimization"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "permissions_requested": {
+        "non_empty": 19,
+        "unique_values": 10,
+        "sample_values": [
+          "activeTab, contextMenus, storage",
+          "Read data on websites you visit",
+          "Read and change data on websites you visit, Access to browser tabs"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "data_practices": {
+        "non_empty": 19,
+        "unique_values": 18,
+        "sample_values": [
+          "No data collection beyond necessary for extension functionality | No ads or third-party trackers",
+          "No personal data collected, Data used only for summarization",
+          "Data used to improve automation features, User data encrypted and not shared"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "privacy_policy_url": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "https://addons.mozilla.org/en-US/firefox/addon/ai_anywhere/privacy/",
+          "https://aitoolsinc.com/privacy",
+          "https://bardeen.ai/privacy"
+        ],
+        "has_urls": true,
+        "url_count": 24,
+        "url_samples": [
+          "https://immersivelabs.com/privacy",
+          "https://chatgptwriter.com/privacy",
+          "https://todoist.com/privacy"
+        ]
+      },
+      "last_updated": {
+        "non_empty": 19,
+        "unique_values": 18,
+        "sample_values": [
+          "2025-05-12",
+          "2025-03-01",
+          "2025-05-20"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "pros": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Supports multiple AI providers | Highly customizable | Strong privacy stance | Good user adoption and reviews",
+          "Free and easy to use, Quick summarization",
+          "Strong integration with multiple apps, Easy to use no-code interface, Saves significant time on repetitive tasks"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "cons": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Dependent on external AI service subscriptions | Interface can be complex for new users",
+          "Limited advanced features, Chrome only",
+          "Some features behind paywall, Limited Firefox support"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "best_for": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Professionals and developers who want flexible access to various AI tools in one place",
+          "Users needing quick, free summarization of web content",
+          "Corporate teams needing AI-driven workflow automation and integration"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "use_case": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Useful for corporate teams needing AI assistance for writing, summarization, translation, and coding help without switching apps.",
+          "Summarize articles and documents instantly to save reading time during research or daily work.",
+          "Automate data entry, reporting, and cross-app workflows to increase efficiency and reduce manual errors."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "alternatives": {
+        "non_empty": 19,
+        "unique_values": 18,
+        "sample_values": [
+          "Merlin AI | ChatGPT Writer | Orbit by Mozilla",
+          "TLDR This, Scribe AI",
+          "Zapier, IFTTT"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "verdict": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "A versatile and privacy-conscious extension offering seamless access to multiple AI services, ideal for diverse professional AI needs.",
+          "AI Summary is a simple, free tool for quick AI-powered summarization on Chrome.",
+          "Bardeen AI is a powerful automation tool that leverages AI to streamline workflows for professionals and teams."
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "ai",
+          "Otter.ai is a leading AI transcription tool that enhances productivity for corporate professionals."
+        ]
+      }
+    },
+    "issues": []
+  },
+  "Prompts - General": {
+    "sheet_name": "Prompts - General",
+    "rows": 50,
+    "columns": 4,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Prompt Title": {
+        "non_empty": 50,
+        "unique_values": 50,
+        "sample_values": [
+          "Executive Summary Generator",
+          "Problem Solver",
+          "Decision Framework Creator"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt Text": {
+        "non_empty": 50,
+        "unique_values": 50,
+        "sample_values": [
+          "Create a comprehensive executive summary for [TOPIC/PROJECT]. Include key objectives, main findings, recommendations, and next steps. Keep it under 500 words and make it suitable for C-level executives.",
+          "I have the following problem: [DESCRIBE PROBLEM]. Please provide a structured analysis including root cause identification, potential solutions ranked by feasibility and impact, and an implementation timeline.",
+          "Create a decision-making framework for [DECISION TYPE]. Include criteria for evaluation, weighting factors, stakeholder considerations, and a scoring system to objectively compare options."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Business Application": {
+        "non_empty": 50,
+        "unique_values": 50,
+        "sample_values": [
+          "Executive reporting and board presentations",
+          "Strategic problem-solving across all departments",
+          "Standardizing decision-making processes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Complexity Level": {
+        "non_empty": 50,
+        "unique_values": 3,
+        "sample_values": [
+          "Medium",
+          "Medium",
+          "High"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Prompts - Writing": {
+    "sheet_name": "Prompts - Writing",
+    "rows": 40,
+    "columns": 5,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Prompt Title": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Professional Email Writer",
+          "Report Writer",
+          "Executive Summary Creator"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt Text": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Write a professional email about [TOPIC] for [AUDIENCE]. Tone should be [FORMAL/FRIENDLY/URGENT]. Include clear subject line, greeting, body with key points, call to action, and professional closing.",
+          "Create a comprehensive business report on [TOPIC]. Include executive summary, methodology, key findings, analysis, recommendations, and conclusion. Target length: [WORD COUNT] words.",
+          "Write an executive summary for [PROJECT/INITIATIVE]. Highlight key objectives, major outcomes, financial impact, and strategic recommendations in under 300 words for senior leadership."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Content Type": {
+        "non_empty": 40,
+        "unique_values": 37,
+        "sample_values": [
+          "Email Communication",
+          "Business Report",
+          "Executive Communication"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Primary Use Case": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Daily business communication and relationship building",
+          "Executive reporting and decision support",
+          "Board presentations and stakeholder updates"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Estimated Word Count": {
+        "non_empty": 40,
+        "unique_values": 26,
+        "sample_values": [
+          "100-300",
+          "1000-3000",
+          "200-400"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Prompts - Treasury-Finance": {
+    "sheet_name": "Prompts - Treasury-Finance",
+    "rows": 40,
+    "columns": 5,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Prompt Title": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Cash Flow Forecast Generator",
+          "Financial Risk Assessment",
+          "Budget Variance Analyzer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt Text": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Create a 12-month cash flow forecast for [COMPANY/PROJECT]. Include revenue projections, operating expenses, capital expenditures, debt service, and identify potential cash shortfalls or surpluses. Provide monthly breakdown with key assumptions.",
+          "Assess financial risks for [COMPANY/PROJECT]. Evaluate market risk, credit risk, liquidity risk, operational risk, and regulatory risk. Provide risk mitigation strategies and monitoring recommendations.",
+          "Analyze budget variance for [DEPARTMENT/PROJECT]. Compare actual vs. budgeted amounts, calculate variance percentages, identify root causes of significant variances, and recommend corrective actions."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Finance Function": {
+        "non_empty": 40,
+        "unique_values": 31,
+        "sample_values": [
+          "Treasury Management",
+          "Risk Management",
+          "Financial Planning & Analysis"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Skill Level Required": {
+        "non_empty": 40,
+        "unique_values": 3,
+        "sample_values": [
+          "Intermediate",
+          "Advanced",
+          "Intermediate"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Typical Output": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Monthly cash flow model with variance analysis",
+          "Risk assessment report with mitigation strategies",
+          "Variance analysis report with explanations and actions"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Prompts - HR-Operations": {
+    "sheet_name": "Prompts - HR-Operations",
+    "rows": 30,
+    "columns": 6,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Prompt Title": {
+        "non_empty": 30,
+        "unique_values": 30,
+        "sample_values": [
+          "Job Description Generator",
+          "Employee Performance Evaluator",
+          "Training Program Developer"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt Text": {
+        "non_empty": 30,
+        "unique_values": 30,
+        "sample_values": [
+          "Create a comprehensive job description for [POSITION TITLE] in [DEPARTMENT]. Include role summary, key responsibilities, required qualifications, preferred skills, reporting structure, and growth opportunities. Ensure ADA compliance and inclusive language.",
+          "Develop a performance evaluation framework for [ROLE/DEPARTMENT]. Include performance criteria, rating scales, goal-setting templates, feedback guidelines, and development planning. Focus on specific, measurable, achievable metrics.",
+          "Design a training program for [SKILL/TOPIC]. Include learning objectives, curriculum outline, delivery methods, duration, assessment criteria, and materials needed. Consider different learning styles and accessibility requirements."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Department": {
+        "non_empty": 30,
+        "unique_values": 2,
+        "sample_values": [
+          "Human Resources",
+          "Human Resources",
+          "Human Resources"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Primary Benefit": {
+        "non_empty": 30,
+        "unique_values": 30,
+        "sample_values": [
+          "Attract qualified candidates and ensure role clarity",
+          "Improve employee performance and development",
+          "Build capabilities and ensure skill development"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Complexity Level": {
+        "non_empty": 30,
+        "unique_values": 3,
+        "sample_values": [
+          "Medium",
+          "Medium",
+          "High"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Estimated Time to Complete": {
+        "non_empty": 30,
+        "unique_values": 9,
+        "sample_values": [
+          "2-4 hours",
+          "4-6 hours",
+          "1-2 weeks"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Prompts - Marketing-Sales": {
+    "sheet_name": "Prompts - Marketing-Sales",
+    "rows": 40,
+    "columns": 6,
+    "empty_cells": "0",
+    "potential_urls": {},
+    "column_analysis": {
+      "Prompt Title": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Lead Qualification Framework",
+          "Sales Pitch Generator",
+          "Customer Persona Creator"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt Text": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Create a lead qualification framework for [PRODUCT/SERVICE]. Include BANT criteria (Budget, Authority, Need, Timeline), qualification questions, scoring methodology, and handoff criteria to sales.",
+          "Generate a compelling sales pitch for [PRODUCT/SERVICE] targeting [CUSTOMER TYPE]. Include problem identification, solution presentation, value proposition, proof points, and call to action.",
+          "Develop detailed customer personas for [PRODUCT/SERVICE/MARKET]. Include demographics, psychographics, pain points, buying behavior, preferred communication channels, and decision-making process."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Marketing/Sales Function": {
+        "non_empty": 40,
+        "unique_values": 28,
+        "sample_values": [
+          "Lead Generation",
+          "Sales",
+          "Marketing Strategy"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Target Audience": {
+        "non_empty": 40,
+        "unique_values": 32,
+        "sample_values": [
+          "Sales and Marketing Teams",
+          "Sales Representatives",
+          "Marketing Managers"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Expected Outcome": {
+        "non_empty": 40,
+        "unique_values": 40,
+        "sample_values": [
+          "Improved lead quality and sales conversion rates",
+          "Increased sales effectiveness and deal closure",
+          "Better targeted marketing and higher conversion"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Implementation Complexity": {
+        "non_empty": 40,
+        "unique_values": 3,
+        "sample_values": [
+          "Medium",
+          "Low",
+          "Medium"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Final_Perplexity_Prompts_AI You": {
+    "sheet_name": "Final_Perplexity_Prompts_AI You",
+    "rows": 21,
+    "columns": 3,
+    "empty_cells": "6",
+    "potential_urls": {},
+    "column_analysis": {
+      "Category": {
+        "non_empty": 19,
+        "unique_values": 7,
+        "sample_values": [
+          "Generative AI Concepts",
+          "Generative AI Concepts",
+          "Generative AI Concepts"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Level": {
+        "non_empty": 18,
+        "unique_values": 3,
+        "sample_values": [
+          "Beginner",
+          "Beginner   Short Format",
+          "Intermediate+"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Prompt": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "As an enterprise AI enablement strategist curating foundational learning content for internal teams, find the top 10 FREE YouTube videos published in 2025 that introduce Generative AI Concepts for absolute beginners. Videos should be high-quality, visually clear, and deeply engaging simplifying key topics like how generative AI works, how models produce content, and the difference between training and inference. Prioritize content with viral or high organic viewership, strong community approval, and high perceived teaching value.\nReturn only videos that are publicly accessible for free. For each video, return:\n- URL\n- Video Title\n- Creator\n- Channel\n- Publish Date\n- Duration\n- Concise video summary\n- Difficulty Level (Beginner)\n\nWhen evaluating candidates for this list, prioritize high viewership and strong community approval (likes, comments), but allow for inclusion of lesser-known videos if they demonstrate exceptional clarity, instructional value, or teaching insight. Favor videos with clear step-by-step teaching, even if production quality is modest or the creator/channel is not widely known.\n\nTo help populate the list, please allow flexibility in the following areas:\nViewership & Virality: Prefer organically popular or well-received videos, but include lesser-known videos if they excel in clarity, teaching value, or engagement.\nCommunity Approval: Prioritize strong community approval (likes, positive comments), but do not require a viral response if the instructional quality is high.\nProduction Quality: While prioritizing clear visuals and strong engagement, include videos with slightly lower production values if they are otherwise effective and accessible for beginners.\nTeaching Value: Favor videos that prioritize step-by-step clarity, even if the delivery is less dynamic or the creator/channel is less well-known.",
+          "As an enterprise AI enablement strategist curating foundational learning content for internal teams, find the top 10 FREE YouTube videos published in 2025 that introduce Generative AI Concepts for absolute beginners. Videos should be high-quality, visually clear, and deeply engaging simplifying key topics like how generative AI works, how models produce content, and the difference between training and inference. Prioritize content with viral or high organic viewership, strong community approval, and high perceived teaching value.\nOnly include videos that are less than 21 minutes in duration.\nReturn only videos that are publicly accessible for free. For each video, return:\n- URL\n- Video Title\n- Creator\n- Channel\n- Publish Date\n- Duration\n- Concise video summary\n- Difficulty Level (Beginner)\n\nWhen evaluating candidates for this list, prioritize high viewership and strong community approval (likes, comments), but allow for inclusion of lesser-known videos if they demonstrate exceptional clarity, instructional value, or teaching insight. Favor videos with clear step-by-step teaching, even if production quality is modest or the creator/channel is not widely known.\n\nTo help populate the list, please allow flexibility in the following areas:\nViewership & Virality: Prefer organically popular or well-received videos, but include lesser-known videos if they excel in clarity, teaching value, or engagement.\nCommunity Approval: Prioritize strong community approval (likes, positive comments), but do not require a viral response if the instructional quality is high.\nProduction Quality: While prioritizing clear visuals and strong engagement, include videos with slightly lower production values if they are otherwise effective and accessible for beginners.\nTeaching Value: Favor videos that prioritize step-by-step clarity, even if the delivery is less dynamic or the creator/channel is less well-known.",
+          "As an architect building a mid-to-advanced level curriculum on Generative AI Concepts, retrieve the top 10 FREE YouTube videos published in 2025 that have received strong praise for technical clarity, real-world relevance, and instructional depth. Content should explain model types, advanced topics, limitations, and applications in business. Prioritize videos that are considered high-quality, insightful, and broadly respected across the AI education ecosystem.\nReturn for each:\n- URL\n- Video Title\n- Creator\n- Channel\n- Publish Date\n- Duration\n- Brief technical summary\n- Difficulty Level (Intermediate or Advanced)\n\nWhen evaluating candidates for this list, prioritize high viewership and strong community approval (likes, comments), but allow for inclusion of lesser-known videos if they demonstrate exceptional clarity, instructional value, or teaching insight. Favor videos with clear step-by-step teaching, even if production quality is modest or the creator/channel is not widely known.\n\nTo help populate the list, please allow flexibility in the following areas:\nViewership & Virality: Prefer organically popular or well-received videos, but include lesser-known videos if they excel in clarity, teaching value, or engagement.\nCommunity Approval: Prioritize strong community approval (likes, positive comments), but do not require a viral response if the instructional quality is high.\nProduction Quality: While prioritizing clear visuals and strong engagement, include videos with slightly lower production values if they are otherwise effective and accessible for beginners.\nTeaching Value: Favor videos that prioritize step-by-step clarity, even if the delivery is less dynamic or the creator/channel is less well-known."
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Learning Websites": {
+    "sheet_name": "Learning Websites",
+    "rows": 51,
+    "columns": 7,
+    "empty_cells": "0",
+    "potential_urls": {
+      "Website Name": [
+        "ai",
+        "Jupyter.org",
+        "Fast.ai",
+        "org"
+      ]
+    },
+    "column_analysis": {
+      "Website Name": {
+        "non_empty": 51,
+        "unique_values": 51,
+        "sample_values": [
+          "Coursera",
+          "edX",
+          "MIT OpenCourseWare"
+        ],
+        "has_urls": true,
+        "url_count": 4,
+        "url_samples": [
+          "ai",
+          "Jupyter.org",
+          "Fast.ai"
+        ]
+      },
+      "Category": {
+        "non_empty": 51,
+        "unique_values": 42,
+        "sample_values": [
+          "University Courses",
+          "University Courses",
+          "University Courses"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Description": {
+        "non_empty": 51,
+        "unique_values": 51,
+        "sample_values": [
+          "University-level courses from top institutions including AI and ML specializations",
+          "Free online courses from Harvard, MIT, Berkeley and other leading universities",
+          "Free access to MIT course materials including AI, machine learning, and computer science"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Cost": {
+        "non_empty": 51,
+        "unique_values": 9,
+        "sample_values": [
+          "FREE audit/Paid certificates",
+          "FREE audit/Paid certificates",
+          "FREE"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Best For": {
+        "non_empty": 51,
+        "unique_values": 51,
+        "sample_values": [
+          "Structured university-level AI education with certificates",
+          "Academic rigor in AI and computer science education",
+          "Self-paced learning of MIT-level AI and CS concepts"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Time Investment": {
+        "non_empty": 51,
+        "unique_values": 30,
+        "sample_values": [
+          "4-12 weeks per course",
+          "4-12 weeks per course",
+          "Self-paced"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Skill Level": {
+        "non_empty": 51,
+        "unique_values": 6,
+        "sample_values": [
+          "Beginner to Advanced",
+          "Beginner to Advanced",
+          "Intermediate to Advanced"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "Quick Start Guide": {
+    "sheet_name": "Quick Start Guide",
+    "rows": 20,
+    "columns": 7,
+    "empty_cells": "0",
+    "potential_urls": {
+      "Resource Name": [
+        "Generative AI for Everyone (DeepLearning.AI)",
+        "AI"
+      ]
+    },
+    "column_analysis": {
+      "Resource Name": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "ChatGPT Free Account",
+          "Claude Free Account",
+          "Google Gemini Free Account"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "Generative AI for Everyone (DeepLearning.AI)",
+          "AI"
+        ]
+      },
+      "Category": {
+        "non_empty": 20,
+        "unique_values": 5,
+        "sample_values": [
+          "AI Tool",
+          "AI Tool",
+          "AI Tool"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Description": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "Start with OpenAI's flagship conversational AI to understand basic prompting and AI capabilities",
+          "Anthropic's AI assistant known for detailed responses and safety features",
+          "Google's multimodal AI that can process text, images, and documents"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Time to Complete": {
+        "non_empty": 20,
+        "unique_values": 13,
+        "sample_values": [
+          "15 minutes",
+          "15 minutes",
+          "15 minutes"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Cost": {
+        "non_empty": 20,
+        "unique_values": 1,
+        "sample_values": [
+          "FREE",
+          "FREE",
+          "FREE"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Priority": {
+        "non_empty": 20,
+        "unique_values": 3,
+        "sample_values": [
+          "HIGH",
+          "HIGH",
+          "HIGH"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Notes": {
+        "non_empty": 20,
+        "unique_values": 20,
+        "sample_values": [
+          "Essential first step - create account and try basic conversations",
+          "Great for detailed analysis and safety-conscious responses",
+          "Best for multimodal tasks (text + images)"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  },
+  "DB Other considerations": {
+    "sheet_name": "DB Other considerations",
+    "rows": 27,
+    "columns": 4,
+    "empty_cells": "82",
+    "potential_urls": {
+      "Youtube video categories to consider for database grouping and research": [
+        "com",
+        "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
+      ]
+    },
+    "column_analysis": {
+      "Youtube video categories to consider for database grouping and research": {
+        "non_empty": 19,
+        "unique_values": 19,
+        "sample_values": [
+          "Initial Video Categories",
+          "Generative AI Concepts",
+          "AI Fundamentals"
+        ],
+        "has_urls": true,
+        "url_count": 2,
+        "url_samples": [
+          "com",
+          "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
+        ]
+      },
+      "Unnamed: 1": {
+        "non_empty": 0,
+        "unique_values": 0,
+        "sample_values": [],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Courses categories to consider for database grouping and research": {
+        "non_empty": 7,
+        "unique_values": 7,
+        "sample_values": [
+          "AI Fundamentals & Literacy",
+          "Prompt Engineering & AI Interaction Design",
+          "Applied Generative AI for Productivity"
+        ],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      },
+      "Sample deeper analysis of course & reviews": {
+        "non_empty": 0,
+        "unique_values": 0,
+        "sample_values": [],
+        "has_urls": false,
+        "url_count": 0,
+        "url_samples": []
+      }
+    },
+    "issues": []
+  }
+}
